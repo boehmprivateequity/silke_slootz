@@ -1,7 +1,7 @@
 {
   "redirects": [
     { "source": "/index2.html", "destination": "/Page01.html", "permanent": true },
-    { "source": "/index3.html", "destination": "/Page04.html", "permanent": true },
+    { "source": "/index3.html", "destination": "/Page05.html", "permanent": true },
     { "source": "/index4.html", "destination": "/Page03.html", "permanent": true }
   ]
 }
