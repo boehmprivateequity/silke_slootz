@@ -667,3 +667,6 @@ h1.as-h2 { font-family: var(--sans); font-size: clamp(2.1rem, 5.4vw, 3.5rem); le
 .svc-page .svc > div > p { font-size: 1.0625rem; }
 .svc-page .svc-more p { font-size: 1rem; line-height: 1.55; color: var(--on-dark); margin-top: 12px; }
 @media (max-width: 700px) { .svc-page .svc { grid-template-columns: minmax(0, 1fr); } .svc-page .svc img { min-height: 0; aspect-ratio: 16 / 9; } }
+
+/* Page03: Wege der Spiritualität unter der Übersicht, heller Hintergrund */
+.p3-wege { background: #faf7ef; color: #29241e; }
