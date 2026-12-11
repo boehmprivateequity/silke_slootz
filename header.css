@@ -3,10 +3,10 @@
 @font-face { font-family: "Cormorant"; src: url(fonts/cormorant.woff2) format("woff2"); font-weight: 300 700; font-display: swap; }
 
 :root {
-  --black: #000; --ink: #1D1B16; --ink-2: #5F594D;
+  --black: #0a1a33; --ink: #0f1f3a; --ink-2: #5F594D;
   --paper: #fff; --paper-2: #F8F4E9; --line: #E4DDCB;
   --sun: #F6C945; --sun-2: #FFD964; --gold-ink: #7A5B00;
-  --on-dark: #F8F4E9; --on-dark-2: #B9B2A2; --tile-dark: #15130E; --line-dark: #3A362C;
+  --on-dark: #F8F4E9; --on-dark-2: #B9B2A2; --tile-dark: #10264a; --line-dark: #2b4775;
   --error: #B3261E;
   --sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
   --serif: "Cormorant", Georgia, serif;
@@ -18,7 +18,7 @@
 .header *, .header { box-sizing: border-box; }
 .header :focus-visible { outline: 3px solid var(--sun); outline-offset: 3px; border-radius: 6px; }
 /* Kopfzeile */
-.header { position: sticky; top: 0; z-index: 50; background: #000; }
+.header { position: sticky; top: 0; z-index: 50; background: #0a1a33; }
 .bar { width: min(1180px, 100% - 40px); margin-inline: auto; height: var(--bar); display: flex; align-items: center; gap: 20px; }
 .brand { font: 600 1.5rem/1 var(--serif); color: var(--on-dark); text-decoration: none; white-space: nowrap; padding: 10px 0; }
 .nav { display: flex; gap: 2px; margin-left: auto; }
@@ -29,9 +29,9 @@
 .lang { display: flex; border: 1px solid rgba(255, 255, 255, .25); border-radius: 999px; overflow: hidden; flex: none; }
 .lang button { background: none; border: 0; color: #fff; min-width: 36px; padding: 0 8px; height: 40px; font: 600 .75rem/1 var(--sans); cursor: pointer; opacity: .75; position: relative; }
 .lang button:hover { opacity: 1; }
-.lang button[aria-pressed="true"] { background: var(--sun); color: #000; opacity: 1; }
+.lang button[aria-pressed="true"] { background: var(--sun); color: #0a1a33; opacity: 1; }
 .lang button:focus-visible { outline-offset: -3px; }
-.lang button[aria-pressed="true"]:focus-visible { outline-color: #000; }
+.lang button[aria-pressed="true"]:focus-visible { outline-color: #0a1a33; }
 .burger { display: none; width: 44px; height: 44px; margin-right: -10px; background: none; border: 0; cursor: pointer; position: relative; }
 .burger span { position: absolute; left: 12px; right: 12px; height: 2px; border-radius: 2px; background: var(--on-dark); transition: transform .3s var(--ease); }
 .burger span:first-child { top: 17px; }
@@ -44,7 +44,7 @@ html:not(.js) .lang, html:not(.js) .burger { display: none; }
 @media (max-width: 1260px) {
   .right { margin-left: auto; }
   .js .burger { display: block; }
-  .js .nav { position: absolute; top: var(--bar); left: 0; right: 0; flex-direction: column; background: #000; padding: 8px 20px 28px; max-height: calc(100vh - var(--bar)); max-height: calc(100dvh - var(--bar)); overflow: auto; visibility: hidden; opacity: 0; transform: translateY(-8px); transition: opacity .25s, transform .25s var(--ease), visibility 0s .25s; }
+  .js .nav { position: absolute; top: var(--bar); left: 0; right: 0; flex-direction: column; background: #0a1a33; padding: 8px 20px 28px; max-height: calc(100vh - var(--bar)); max-height: calc(100dvh - var(--bar)); overflow: auto; visibility: hidden; opacity: 0; transform: translateY(-8px); transition: opacity .25s, transform .25s var(--ease), visibility 0s .25s; }
   .js .nav.open { visibility: visible; opacity: 1; transform: none; transition: opacity .25s, transform .25s var(--ease); }
   .js .nav a { font-size: 1.5rem; font-weight: 600; letter-spacing: -.02em; padding: 12px 0; opacity: 1; }
   html:not(.js) .nav { overflow-x: auto; }
@@ -65,6 +65,6 @@ section, .level, .footer, body > footer { position: relative; }
 .page-mark b { font: 700 1rem/1 var(--sans); letter-spacing: 0; color: var(--gold-ink); font-variant-numeric: lining-nums tabular-nums; }
 .hero > .page-mark, .stage > .page-mark, .level > .page-mark, .closing > .page-mark, .cards-wrap > .page-mark, .mapwrap > .page-mark, body > footer:not(.footer) > .page-mark { color: var(--on-dark-2); }
 .hero > .page-mark b, .stage > .page-mark b, .level > .page-mark b, .closing > .page-mark b, .cards-wrap > .page-mark b, .mapwrap > .page-mark b, body > footer:not(.footer) > .page-mark b { color: var(--sun); }
-.level > .page-mark { padding: 8px 12px 8px 10px; border: 0; border-radius: 999px; background: rgba(0, 0, 0, .72); color: var(--on-dark); }
+.level > .page-mark { padding: 8px 12px 8px 10px; border: 0; border-radius: 999px; background: rgba(4,14,32, .72); color: var(--on-dark); }
 .footer { padding-top: 76px; }
 @media (max-width: 640px) { .hero:has(> .page-mark) { padding-top: 84px; } .page-mark { top: 18px; } }
