@@ -3,8 +3,8 @@
   Object.keys(add).forEach(function (l) { Object.assign(window.DICT[l], add[l]); });
 })({
   en: {
-    "meta2.title": "The six levels – Silke Slootz",
-    "meta2.desc": "From the Source to Matrix Earth: the six levels as Silke Slootz perceives them, and how she works with them.",
+    "meta2.title": "The six levels – Silke",
+    "meta2.desc": "From the Source to Matrix Earth: the six levels as Silke perceives them, and how she works with them.",
     "ov.k": "The levels", "ov.h": "Connected to the Source.",
     "ov.p": "I experience myself as a link between the highest level and people. Together with beings of light, I want to bring light to the Earth.",
     "ov.alt": "A column of light from the Source through rings of light down to a woman on Earth (illustration)",
@@ -50,8 +50,8 @@
     "e.r": "Plato tells of prisoners who take shadows on a cave wall for reality. Indian thought knows maya, illusion. In 2003 the philosopher Nick Bostrom asked whether we live in a simulation. Critics consider the idea untestable."
   },
   pt: {
-    "meta2.title": "Os seis níveis – Silke Slootz",
-    "meta2.desc": "Da Fonte à Matriz Terra: os seis níveis tal como Silke Slootz os percebe e como trabalha com eles.",
+    "meta2.title": "Os seis níveis – Silke",
+    "meta2.desc": "Da Fonte à Matriz Terra: os seis níveis tal como Silke os percebe e como trabalha com eles.",
     "ov.k": "Os níveis", "ov.h": "Ligada até à Fonte.",
     "ov.p": "Sinto-me como uma ligação entre o nível mais alto e as pessoas. Com os seres de luz, quero trazer luz à Terra.",
     "ov.alt": "Coluna de luz da Fonte, através de anéis de luz, até uma mulher na Terra (ilustração)",
@@ -97,8 +97,8 @@
     "e.r": "Platão conta a história de prisioneiros que tomam as sombras na parede de uma caverna por realidade. O pensamento indiano conhece maya, a ilusão. Em 2003, o filósofo Nick Bostrom perguntou se vivemos numa simulação. Os críticos consideram a ideia impossível de testar."
   },
   es: {
-    "meta2.title": "Los seis niveles – Silke Slootz",
-    "meta2.desc": "De la Fuente a la Matriz Tierra: los seis niveles tal como Silke Slootz los percibe y cómo trabaja con ellos.",
+    "meta2.title": "Los seis niveles – Silke",
+    "meta2.desc": "De la Fuente a la Matriz Tierra: los seis niveles tal como Silke los percibe y cómo trabaja con ellos.",
     "ov.k": "Los niveles", "ov.h": "Conectada hasta la Fuente.",
     "ov.p": "Me siento como un vínculo entre el nivel más alto y las personas. Junto con los seres de luz quiero traer luz a la Tierra.",
     "ov.alt": "Columna de luz desde la Fuente, a través de anillos de luz, hasta una mujer en la Tierra (ilustración)",

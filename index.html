@@ -3,19 +3,21 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Silke Slootz – Channeling, Tarot und systemische Begleitung in München</title>
-<meta name="description" content="Silke Slootz begleitet dich in München mit Channeling, Tarot, Familienaufstellungen und energetischer Arbeit. Termin per Telefon oder WhatsApp.">
+<title>Silke – das Medium · Brücke zwischen den Welten</title>
+<meta name="description" content="Silke ist Medium in München. Sie verbindet dich mit der geistigen Welt und hilft dir, Antworten auf die großen Fragen deines Lebens zu finden.">
 <meta name="theme-color" content="#000000">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://silke-slootz.vercel.app/">
-<meta property="og:title" content="Silke Slootz – Brücke zwischen den Welten">
-<meta property="og:description" content="Channeling, Tarot und systemische Begleitung in München">
+<meta property="og:title" content="Silke – das Medium · Brücke zwischen den Welten">
+<meta property="og:description" content="Woher komme ich? Wohin gehe ich? Medium in München.">
 <meta property="og:image" content="https://silke-slootz.vercel.app/images/energiearbeit.jpg">
 <link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="header.css">
 <link rel="stylesheet" href="styles.css">
 <script>document.documentElement.classList.add("js")</script>
 <script src="i18n.js" defer></script>
+<script src="i18n1.js" defer></script>
 <script src="app.js" defer></script>
 </head>
 <body>
@@ -23,14 +25,14 @@
 
 <header class="header">
   <div class="bar">
-    <a class="brand" href="#start">Silke Slootz</a>
+    <a class="brand" href="#start">Silke<span class="brand-sub"> · das Medium</span></a>
     <nav class="nav" id="nav" aria-label="Hauptnavigation" data-i18n-attr="aria-label:nav.label">
       <a href="#leistungen" data-i18n="nav.services">Leistungen</a>
+      <a href="#seelenweg" data-i18n="nav.soul">Weg der Seelen</a>
       <a href="index2.html" data-i18n="nav.levels">Die Ebenen</a>
+      <a href="index3.html" data-i18n="nav.ways">Wege &amp; Monitor</a>
       <a href="#ueber" data-i18n="nav.about">Über Silke</a>
-      <a href="#weg" data-i18n="nav.way">Mein Weg</a>
-      <a href="#chakren" data-i18n="nav.chakras">Chakren</a>
-      <a href="#dualitaet" data-i18n="nav.duality">D1 &amp; D2</a>
+      <a href="index2.html#chakren" data-i18n="nav.chakras">Chakren</a>
       <a href="#kontakt" data-i18n="nav.contact">Kontakt</a>
     </nav>
     <div class="right">
@@ -47,94 +49,132 @@
 
 <main id="main" tabindex="-1">
 
-<section class="hero" id="start">
-  <div class="wrap">
-    <p class="hero-name">Silke Slootz</p>
-    <h1 data-i18n="hero.h">Brücke zwischen den Welten.</h1>
-    <p class="hero-sub" data-i18n="hero.p">Channeling, Tarot und systemische Begleitung in München.</p>
-    <div class="cta">
-      <a class="btn" href="#kontakt" data-i18n="cta.book">Termin anfragen</a>
-      <a class="more on-dark" href="#leistungen" data-i18n="cta.services">Leistungen ansehen</a>
+<!-- 01 Silke, das Medium: passt auf einen Bildschirm -->
+<section class="hero light fit" id="start">
+  <div class="page-mark"><i aria-hidden="true"></i><span data-i18n="pm.start">Start</span><b>01</b></div>
+  <div class="wrap fit-grid">
+    <div class="fit-text">
+      <h1 class="fit-name">Silke <span>das Medium</span></h1>
+      <p class="fit-tag" data-i18n="hero.h">Brücke zwischen den Welten.</p>
+      <p class="fit-q" id="fragen" data-i18n="q.h">Stellst du dir auch diese Fragen?</p>
+      <ul class="fit-list">
+        <li data-i18n="q1">Woher komme ich?</li>
+        <li data-i18n="q2">Wohin gehe ich, wenn ich sterbe?</li>
+        <li data-i18n="q3">Was ist meine Seele?</li>
+        <li data-i18n="q4">Warum erleben wir Leid?</li>
+        <li data-i18n="q5">Was geschieht nach dem Tod?</li>
+        <li data-i18n="q6">Gibt es etwas, das alles miteinander verbindet?</li>
+      </ul>
+      <p class="fit-a" data-i18n="q.a">Auf diese Fragen gibt es Antworten. Ich empfange sie aus der geistigen Welt und übersetze sie für dich.</p>
+      <div class="cta">
+        <a class="btn" href="tel:+491791239006"><span data-i18n="q.cta">Ruf mich an</span>&nbsp;· +49 179 1239006</a>
+        <a class="more" href="https://wa.me/491791239006" target="_blank" rel="noopener" data-wa data-i18n="cta.wa">Nachricht per WhatsApp</a>
+      </div>
     </div>
-  </div>
-  <img class="hero-img" src="images/energiearbeit.jpg" width="1106" height="676" fetchpriority="high"
-       alt="Silke Slootz in weißer Kleidung hält die Hände über eine liegende Person (Illustration)" data-i18n-attr="alt:hero.alt">
-</section>
-
-<section class="statement">
-  <div class="wrap narrow reveal">
-    <p data-i18n="st.p1">Wer bin ich? Warum wiederholen sich Erfahrungen? Welchen Weg habe ich für mein Leben gewählt?</p>
-    <p class="strong" data-i18n="st.p2">Manche Fragen beantwortet der Verstand nicht allein. Ich begleite dich dabei, sie aus einer anderen Perspektive zu sehen.</p>
+    <img class="fit-img" src="images/energiearbeit.jpg" width="1106" height="676" fetchpriority="high"
+         alt="Silke in weißer Kleidung hält die Hände über eine liegende Person (Illustration)" data-i18n-attr="alt:hero.alt">
   </div>
 </section>
 
-<section class="section paper-2" id="leistungen">
+<!-- 02 Die vier Ebenen -->
+<section class="stage bridge" id="verbindung">
+  <div class="page-mark"><i aria-hidden="true"></i><span data-i18n="pm.q">Verbindung</span><b>02</b></div>
   <div class="wrap">
-    <h2 class="reveal" data-i18n="sv.h">Vier Wege zu mehr Klarheit.</h2>
-    <div class="bento">
-
-      <article class="tile dark reveal">
-        <img src="images/channeling.jpg" width="720" height="188" loading="lazy" alt="Frau blickt auf ein goldenes Licht am Horizont (Illustration)" data-i18n-attr="alt:ch.alt">
-        <div class="tile-body">
-          <h3 data-i18n="ch.h">Channeling</h3>
-          <p data-i18n="ch.p">Impulse aus höheren Ebenen, für dich übersetzt.</p>
-          <details><summary data-i18n="more">Mehr erfahren</summary>
-            <p data-i18n="ch.d1">Ich verbinde mich mit höheren Energien und wirke wie ein Kanal. Was ich empfange, sind innere Bilder, Worte und Empfindungen. Ich gebe sie dir als Anregung weiter.</p>
-            <p data-i18n="ch.d2">Themen: Lebensfragen, Partnerschaft, wiederkehrende Muster, berufliche und private Veränderungen, Sinnfragen, Trauer und Verlust.</p>
-          </details>
-        </div>
-      </article>
-
-      <article class="tile dark reveal">
-        <img src="images/tarot.jpg" width="696" height="188" loading="lazy" alt="Aufgefächerte Tarotkarten auf einem Holztisch (Illustration)" data-i18n-attr="alt:ta.alt">
-        <div class="tile-body">
-          <h3 data-i18n="ta.h">Tarot</h3>
-          <p data-i18n="ta.p">Die Karten als Spiegel deiner Situation.</p>
-          <details><summary data-i18n="more">Mehr erfahren</summary>
-            <p data-i18n="ta.d1">Die Symbolik der Karten hilft, Gedanken zu ordnen und Wünsche oder Konflikte bewusster wahrzunehmen. Themen sind Beziehungen, Entscheidungen, Neuanfänge und deine persönliche Entwicklung.</p>
-            <p data-i18n="ta.d2">Die Karten garantieren keine Vorhersagen. Deine Entscheidungen triffst du selbst.</p>
-          </details>
-        </div>
-      </article>
-
-      <article class="tile dark reveal">
-        <img src="images/familienaufstellung.jpg" width="720" height="188" loading="lazy" alt="Figuren im Kreis, durch Lichtlinien verbunden (Illustration)" data-i18n-attr="alt:fa.alt">
-        <div class="tile-body">
-          <h3 data-i18n="fa.h">Familienaufstellungen</h3>
-          <p data-i18n="fa.p">Beziehungen sehen. Den eigenen Platz erkennen.</p>
-          <details><summary data-i18n="more">Mehr erfahren</summary>
-            <p data-i18n="fa.d1">Manche Muster begleiten Familien über Jahre. Die systemisch orientierte Aufstellungsarbeit macht Rollen und Beziehungen sichtbar, damit neue Perspektiven entstehen können.</p>
-          </details>
-        </div>
-      </article>
-
-      <article class="tile dark reveal">
-        <img class="focus-hands" src="images/energiearbeit.jpg" width="1106" height="676" loading="lazy" alt="Hände über einer ruhenden Person (Illustration)" data-i18n-attr="alt:en.alt">
-        <div class="tile-body">
-          <h3 data-i18n="en.h">Energetische Arbeit</h3>
-          <p data-i18n="en.p">Ruhe, Achtsamkeit, ganz ohne Berührung.</p>
-          <details><summary data-i18n="more">Mehr erfahren</summary>
-            <p data-i18n="en.d1">Du liegst bekleidet auf einer Liege. Ich halte meine Hände über Gesicht und Körper, ohne dich zu berühren. Das kann Entspannung und Selbstreflexion unterstützen.</p>
-            <p data-i18n="en.d2">Die Sitzung ist kein medizinisches Verfahren und verspricht keine Heilung.</p>
-          </details>
-        </div>
-      </article>
-
-      <article class="tile wide reveal" id="medialitaet">
-        <div class="tile-body">
-          <h3 data-i18n="me.h">Kontakt zur geistigen Welt</h3>
-          <p data-i18n="me.p">Ich nehme astrale Wesenheiten wahr und erlebe Verbindungen zu Seelen, die ihren Körper abgelegt haben. Am leichtesten gelingt mir das meist um die ersten 40 Tage nach dem Tod.</p>
-          <p class="small" data-i18n="me.s">Diese Erfahrungen sind persönlich und nicht überprüfbar. Ich verspreche keinen Kontakt zu Verstorbenen. Bei Trauer begleite ich dich behutsam.</p>
-          <a class="more" href="index2.html#seelen" data-i18n="me.more">Zur Ebene der Seelen</a>
-        </div>
-      </article>
+    <h2 class="reveal" data-i18n="br.h">Ich bin Medium. Verbunden bis zur Quelle.</h2>
+    <div class="bridge-grid">
+      <div class="bridge-main reveal">
+        <img src="images/bruecke.jpg" width="1200" height="1200" alt="Von der Quelle führt ein Lichtstrahl durch die Pyramide der astralen Ebene mit den Administratoren und den Seelen hinab zu Silke vor der Universität auf der Erde (Illustration)" data-i18n-attr="alt:br.alt2">
+        <span class="pts" aria-hidden="true"><b style="left:56.5%;top:8%">1</b><b style="left:64%;top:35%">2</b><b style="left:78%;top:57%">3</b><b style="left:33%;top:88%">4</b><em style="left:62%;top:93%">Silke</em></span>
+      </div>
+      <div class="bridge-right">
+      <ol class="bridge-tiles four reveal" aria-label="Die vier Ebenen" data-i18n-attr="aria-label:br.l4">
+        <li><a href="index2.html#quelle"><img src="images/ebene-quelle.jpg" width="1600" height="900" loading="lazy" alt=""><b aria-hidden="true">1</b><span><strong data-i18n="b1.h">Quelle</strong><em data-i18n="b1.p">Unser Ursprung. Aus ihr kommt alles.</em></span></a></li>
+        <li><a href="index2.html#schoepfer"><img src="images/ebene-schoepfer.jpg" width="1600" height="900" loading="lazy" alt=""><b aria-hidden="true">2</b><span><strong data-i18n="b2.h">Administratoren</strong><small data-i18n="b2.k">auch Götter</small><em data-i18n="b2.p">Gottvater, Gottmutter, Gottsohn und viele mehr.</em></span></a></li>
+        <li><a href="index2.html#astral"><img src="images/ebene-astral.jpg" width="1600" height="900" loading="lazy" alt=""><b aria-hidden="true">3</b><span><strong data-i18n="b3.h">Astrale Welten</strong><small data-i18n="b3.k">unsere Heimat</small><em data-i18n="b3.p">Die astralen Ebenen sind unsere Heimat. Hierher kehren wir nach dem Tod zurück. Hier kommen alle Erinnerungen wieder, und wir begegnen allen unseren Mitspielern von der Erde.</em></span></a></li>
+        <li><a href="index2.html#erde"><img src="images/ebene-erde.jpg" width="1600" height="900" loading="lazy" alt=""><b aria-hidden="true">4</b><span><strong data-i18n="b4.h">Matrix Erde</strong><small data-i18n="b4.k">die Lernstation</small><em data-i18n="b4.p">Eine virtuelle Welt innerhalb der astralen Ebene: ein Spielfeld und eine Universität mit festem Lehrplan.</em></span></a></li>
+      </ol>
+      <p class="bridge-text reveal" data-i18n="br.p">Jeder Mensch erlebt die Ebenen anders. Für mich hängt alles zusammen. Ich verstehe es als meinen Auftrag, diese Verbindung zu erklären und dir dabei zu helfen.</p>
+      </div>
     </div>
   </div>
 </section>
 
+<!-- 03 Leistungen -->
+<section class="section fit3" id="leistungen">
+  <div class="page-mark"><i aria-hidden="true"></i><span data-i18n="nav.services">Leistungen</span><b>03</b></div>
+  <div class="wrap">
+    <h2 class="reveal" data-i18n="sv.h2">Was ich für dich tue.</h2>
+    <ul class="svc-list">
+      <li class="svc reveal"><img src="images/ebene-seelen.jpg" width="720" height="400" loading="lazy" alt=""><div><h3 data-i18n="me.h">Kontakt zur geistigen Welt</h3><p data-i18n="me.p2">Ich verbinde dich mit Seelen, die ihren Körper abgelegt haben.</p><details><summary data-i18n="more">Mehr erfahren</summary><p data-i18n="me.p">Ich nehme astrale Wesenheiten wahr und erlebe Verbindungen zu Seelen, die ihren Körper abgelegt haben. Am leichtesten gelingt mir das meist um die ersten 40 Tage nach dem Tod.</p><p data-i18n="me.s">Diese Erfahrungen sind persönlich und nicht überprüfbar. Ich verspreche keinen Kontakt zu Verstorbenen. Bei Trauer begleite ich dich behutsam.</p></details></div></li>
+      <li class="svc reveal"><img src="images/channeling.jpg" width="720" height="400" loading="lazy" alt=""><div><h3 data-i18n="ch.h">Channeling</h3><p data-i18n="ch.p">Impulse aus höheren Ebenen, für dich übersetzt.</p><details><summary data-i18n="more">Mehr erfahren</summary><p data-i18n="ch.d1">Ich verbinde mich mit höheren Energien und wirke wie ein Kanal. Was ich empfange, sind innere Bilder, Worte und Empfindungen. Ich gebe sie dir als Anregung weiter.</p><p data-i18n="ch.d2">Themen: Lebensfragen, Partnerschaft, wiederkehrende Muster, berufliche und private Veränderungen, Sinnfragen, Trauer und Verlust.</p></details></div></li>
+      <li class="svc reveal"><img class="focus-hands" src="images/energiearbeit.jpg" width="720" height="400" loading="lazy" alt=""><div><h3 data-i18n="en.h">Energetische Arbeit</h3><p data-i18n="en.p">Ruhe, Achtsamkeit, ganz ohne Berührung.</p><details><summary data-i18n="more">Mehr erfahren</summary><p data-i18n="en.d1">Du liegst bekleidet auf einer Liege. Ich halte meine Hände über Gesicht und Körper, ohne dich zu berühren. Das kann Entspannung und Selbstreflexion unterstützen.</p><p data-i18n="en.d2">Die Sitzung ist kein medizinisches Verfahren und verspricht keine Heilung.</p></details></div></li>
+      <li class="svc reveal"><img src="images/familienaufstellung.jpg" width="720" height="400" loading="lazy" alt=""><div><h3 data-i18n="fa.h">Familienaufstellungen</h3><p data-i18n="fa.p">Beziehungen sehen. Den eigenen Platz erkennen.</p><details><summary data-i18n="more">Mehr erfahren</summary><p data-i18n="fa.d1">Manche Muster begleiten Familien über Jahre. Die systemisch orientierte Aufstellungsarbeit macht Rollen und Beziehungen sichtbar, damit neue Perspektiven entstehen können.</p></details></div></li>
+      <li class="svc reveal"><img src="images/tarot.jpg" width="720" height="400" loading="lazy" alt=""><div><h3 data-i18n="ta.h">Tarot</h3><p data-i18n="ta.p">Die Karten als Spiegel deiner Situation.</p><details><summary data-i18n="more">Mehr erfahren</summary><p data-i18n="ta.d1">Die Symbolik der Karten hilft, Gedanken zu ordnen und Wünsche oder Konflikte bewusster wahrzunehmen. Themen sind Beziehungen, Entscheidungen, Neuanfänge und deine persönliche Entwicklung.</p><p data-i18n="ta.d2">Die Karten garantieren keine Vorhersagen. Deine Entscheidungen triffst du selbst.</p></details></div></li>
+    </ul>
+    <div class="svc-foot reveal"><p data-i18n="svc.q">Nicht sicher, was zu dir passt? Wir finden es gemeinsam heraus.</p><a class="btn" href="tel:+491791239006"><span data-i18n="q.cta">Ruf mich an</span>&nbsp;· +49 179 1239006</a></div>
+  </div>
+</section>
+
+<!-- 04 Der Weg aller Seelen -->
+<section class="section stage fit4" id="seelenweg">
+  <div class="page-mark"><i aria-hidden="true"></i><span data-i18n="nav.soul">Weg der Seelen</span><b>04</b></div>
+  <div class="wrap">
+    <div class="sw-head reveal">
+      <h2 data-i18n="sw.h">Der Weg aller Seelen.</h2>
+      <p data-i18n="sw.p">Warum ist die Welt so, wie sie ist? So hat es sich mir in meinen Channelings gezeigt: der Weg, den alle Wesen in der dualen Welt gehen.</p>
+    </div>
+    <figure class="sw-chart wide reveal">
+        <svg viewBox="0 0 1200 300" role="img" aria-label="Schaubild: Von der Quelle über die Trennung in Dualität 1 und die Einheit in Dualität 2 zur direkten Verbindung mit der Quelle in Dualität 3" data-i18n-attr="aria-label:sw.alt3">
+          <defs>
+            <radialGradient id="swGlow"><stop offset="0" stop-color="#FFF1C4"/><stop offset=".35" stop-color="#F6C945"/><stop offset="1" stop-color="#F6C945" stop-opacity="0"/></radialGradient>
+            <linearGradient id="swD2" x1="0" x2="1"><stop offset="0" stop-color="#F6C945" stop-opacity="0"/><stop offset="1" stop-color="#F6C945" stop-opacity=".16"/></linearGradient>
+          </defs>
+          <rect x="560" y="0" width="340" height="300" fill="url(#swD2)"/>
+          <rect x="900" y="0" width="300" height="300" fill="#F6C945" fill-opacity=".1"/>
+          <line x1="560" y1="14" x2="560" y2="254" stroke="#F6C945" stroke-opacity=".4" stroke-dasharray="4 6"/>
+          <line x1="900" y1="14" x2="900" y2="254" stroke="#F6C945" stroke-opacity=".6" stroke-dasharray="4 6"/>
+          <text x="20" y="52" class="sw-big">D1</text><text x="580" y="52" class="sw-big gold">D2</text><text x="1180" y="52" class="sw-big gold" text-anchor="end">D3</text>
+          <path d="M70 150 C 120 150 140 104 176 98 M70 150 C 120 150 140 196 176 202" class="sw-line"/>
+          <path d="M204 96 L 300 68 M204 96 L 300 124 M204 204 L 322 180 M204 204 L 322 236" class="sw-line faint"/>
+          <circle cx="70" cy="150" r="58" fill="url(#swGlow)" opacity=".8"/><circle cx="70" cy="150" r="17" fill="#FFF1C4"/>
+          <g fill="none" stroke-width="3" stroke-linecap="round"><g stroke="#E9E1CE"><circle cx="190" cy="92" r="11"/><path d="M190 103 V 121 M181 113 H 199"/></g><g stroke="#F6C945"><circle cx="190" cy="208" r="11"/><path d="M198 200 L 210 188 M201 188 H 210 V 197"/></g></g>
+          
+          <g fill="#E9E1CE"><circle cx="300" cy="66" r="5"/><circle cx="300" cy="94" r="5"/><circle cx="300" cy="122" r="5"/><circle cx="300" cy="150" r="5"/><circle cx="300" cy="178" r="5"/><circle cx="300" cy="206" r="5"/><circle cx="300" cy="234" r="5"/></g>
+          <g fill="#F6C945"><circle cx="322" cy="66" r="5"/><circle cx="322" cy="94" r="5"/><circle cx="322" cy="122" r="5"/><circle cx="322" cy="150" r="5"/><circle cx="322" cy="178" r="5"/><circle cx="322" cy="206" r="5"/><circle cx="322" cy="234" r="5"/></g>
+          <g fill="#B9B2A2"><circle cx="372" cy="54" r="2.5"/><circle cx="398" cy="102" r="2"/><circle cx="380" cy="160" r="3"/><circle cx="410" cy="210" r="2.5"/><circle cx="430" cy="68" r="2"/><circle cx="446" cy="138" r="3"/><circle cx="420" cy="248" r="2"/><circle cx="462" cy="190" r="2.5"/><circle cx="476" cy="90" r="2"/><circle cx="356" cy="224" r="2"/><circle cx="452" cy="40" r="2"/><circle cx="488" cy="236" r="2"/><circle cx="364" cy="116" r="2"/><circle cx="500" cy="150" r="2.5"/><circle cx="436" cy="108" r="2"/></g>
+          <g stroke="#D93A2B" stroke-width="2" fill="none" stroke-linecap="round"><path d="M386 80 l10 12 -8 10 12 10"/><path d="M440 170 l12 -8 6 14 12 -10"/><path d="M404 224 l-8 12 12 6 -6 12"/><path d="M470 120 l10 10 -10 8"/></g>
+          <path d="M490 60 C 550 80 580 130 610 150 M500 242 C 556 224 580 174 610 150 M512 150 L 610 150" class="sw-line"/>
+          <line x1="610" y1="22" x2="610" y2="136" stroke="#FFF1C4" stroke-width="2" stroke-dasharray="2 6"/>
+          <circle cx="610" cy="22" r="22" fill="url(#swGlow)"/><circle cx="610" cy="150" r="9" fill="#F6C945"/>
+          <path d="M620 150 L 694 150" class="sw-line"/>
+          <g fill="#F6C945" stroke="#F6C945" stroke-width="2"><line x1="708" y1="72" x2="736" y2="72"/><circle cx="708" cy="72" r="6"/><circle cx="736" cy="72" r="6"/><line x1="708" y1="111" x2="736" y2="111"/><circle cx="708" cy="111" r="6"/><circle cx="736" cy="111" r="6"/><line x1="708" y1="150" x2="736" y2="150"/><circle cx="708" cy="150" r="6"/><circle cx="736" cy="150" r="6"/><line x1="708" y1="189" x2="736" y2="189"/><circle cx="708" cy="189" r="6"/><circle cx="736" cy="189" r="6"/><line x1="708" y1="228" x2="736" y2="228"/><circle cx="708" cy="228" r="6"/><circle cx="736" cy="228" r="6"/></g>
+          <path d="M750 72 C 790 80 806 128 830 150 M750 228 C 790 220 806 172 830 150 M750 150 L 812 150" class="sw-line"/>
+          <circle cx="830" cy="150" r="44" fill="url(#swGlow)" opacity=".9"/><circle cx="830" cy="150" r="13" fill="#FFF8DD"/>
+          <path d="M860 150 L 960 150" class="sw-line" stroke-dasharray="3 5"/>
+          <g stroke="#FFF1C4" stroke-opacity=".7" stroke-width="1.4"><line x1="1050" y1="150" x2="1050" y2="66"/><line x1="1050" y1="150" x2="1092" y2="77"/><line x1="1050" y1="150" x2="1123" y2="108"/><line x1="1050" y1="150" x2="1134" y2="150"/><line x1="1050" y1="150" x2="1123" y2="192"/><line x1="1050" y1="150" x2="1092" y2="223"/><line x1="1050" y1="150" x2="1050" y2="234"/><line x1="1050" y1="150" x2="1008" y2="223"/><line x1="1050" y1="150" x2="977" y2="192"/><line x1="1050" y1="150" x2="966" y2="150"/><line x1="1050" y1="150" x2="977" y2="108"/><line x1="1050" y1="150" x2="1008" y2="77"/></g>
+          <circle cx="1050" cy="150" r="84" fill="none" stroke="#F6C945" stroke-opacity=".35"/>
+          <g fill="#FFF1C4"><circle cx="1050" cy="66" r="6"/><circle cx="1092" cy="77" r="6"/><circle cx="1123" cy="108" r="6"/><circle cx="1134" cy="150" r="6"/><circle cx="1123" cy="192" r="6"/><circle cx="1092" cy="223" r="6"/><circle cx="1050" cy="234" r="6"/><circle cx="1008" cy="223" r="6"/><circle cx="977" cy="192" r="6"/><circle cx="966" cy="150" r="6"/><circle cx="977" cy="108" r="6"/><circle cx="1008" cy="77" r="6"/></g>
+          <circle cx="1050" cy="150" r="66" fill="url(#swGlow)"/><circle cx="1050" cy="150" r="20" fill="#FFF8DD"/>
+          <g class="sw-key"><circle cx="70" cy="282" r="13"/><text x="70" y="287">A</text><circle cx="190" cy="282" r="13"/><text x="190" y="287">B</text><circle cx="311" cy="282" r="13"/><text x="311" y="287">C</text><circle cx="430" cy="282" r="13"/><text x="430" y="287">D</text><circle cx="610" cy="282" r="13"/><text x="610" y="287">E</text><circle cx="722" cy="282" r="13"/><text x="722" y="287">F</text><circle cx="830" cy="282" r="13"/><text x="830" y="287">G</text><circle cx="1050" cy="282" r="13"/><text x="1050" y="287">H</text></g>
+        </svg>
+      </figure>
+    <h3 class="sw-th reveal" data-i18n="sa.h">Die Quelle erschafft die duale Welt</h3>
+    <div class="sw-tables">
+      <table class="sw-table reveal"><caption data-i18n="sw.d1">Dualität 1 (D1) · Die Trennung</caption><tbody><tr><th scope="row"><b>A</b></th><td><a class="sw-go" href="index4.html#a"><strong data-i18n="sa.h">Die Quelle erschafft die duale Welt</strong></a></td></tr><tr><th scope="row"><b>B</b></th><td><a class="sw-go" href="index4.html#b"><strong data-i18n="sb.h">Das erste Spiel heißt Trennung</strong></a></td></tr><tr><th scope="row"><b>C</b></th><td><a class="sw-go" href="index4.html#c"><strong data-i18n="sc.h">Die Urfamilie</strong></a></td></tr><tr><th scope="row"><b>D</b></th><td><a class="sw-go" href="index4.html#d"><strong data-i18n="sd.h">Die Trennung wird zu extrem</strong></a></td></tr></tbody></table>
+      <table class="sw-table gold reveal"><caption data-i18n="sw.d23">Dualität 2 (D2) und 3 (D3) · Die Einheit</caption><tbody><tr><th scope="row"><b>E</b></th><td><a class="sw-go" href="index4.html#e"><strong data-i18n="se.h">Das Programm Einheit</strong></a></td></tr><tr><th scope="row"><b>F</b></th><td><a class="sw-go" href="index4.html#f"><strong data-i18n="sf.h">Die Letzten in D1</strong></a></td></tr><tr><th scope="row"><b>G</b></th><td><a class="sw-go" href="index4.html#g"><strong data-i18n="sg.h">D2 wird neu eingestellt</strong></a></td></tr><tr><th scope="row"><b>H</b></th><td><a class="sw-go" href="index4.html#h"><strong data-i18n="sh.h">D3: direkt mit der Quelle verbunden</strong></a></td></tr></tbody></table>
+    </div>
+    <div class="sw-bottom">
+      <p class="small" data-i18n="sw.s">Dieses Schaubild zeigt mein spirituelles Weltbild, so wie ich es in Channelings empfange. Es ist keine wissenschaftliche Aussage.</p>
+      <a class="more on-dark" href="index4.html" data-i18n="sw.all">Alle Schritte im Detail</a>
+    </div>
+  </div>
+</section>
+
+<!-- 04 Über Silke und mein Weg -->
 <section class="section" id="ueber">
+  <div class="page-mark"><i aria-hidden="true"></i><span data-i18n="nav.about">Über Silke</span><b>05</b></div>
   <div class="wrap about">
-    <img class="portrait reveal" src="images/portrait.jpg" width="326" height="476" loading="lazy" alt="Porträt von Silke Slootz" data-i18n-attr="alt:ab.alt">
+    <img class="portrait reveal" src="images/portrait.jpg" width="326" height="476" loading="lazy" alt="Porträt von Silke" data-i18n-attr="alt:ab.alt">
     <div class="reveal">
       <h2 data-i18n="ab.h">Ein Mensch zwischen zwei Welten.</h2>
       <p class="lead" data-i18n="ab.p1">Ich bin Frau, Mutter und Partnerin. Seit meiner Kindheit spüre ich, dass die sichtbare Welt nicht die ganze Wirklichkeit ist. Schon meine Mutter war spirituell.</p>
@@ -143,11 +183,8 @@
       <p class="small" data-i18n="ab.s">So sehe ich die Welt. Es ist meine spirituelle Überzeugung und keine wissenschaftliche Aussage.</p>
     </div>
   </div>
-</section>
-
-<section class="section paper-2" id="weg">
-  <div class="wrap gallery-head">
-    <h2 class="reveal" data-i18n="wy.h">Technologie. Familie. Spiritualität.</h2>
+  <div class="wrap gallery-head" id="weg">
+    <h3 class="way-h reveal" data-i18n="wy.h">Technologie. Familie. Spiritualität.</h3>
     <div class="arrows">
       <button type="button" data-scroll="-1" aria-label="Zurück" data-i18n-attr="aria-label:prev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
       <button type="button" data-scroll="1" aria-label="Weiter" data-i18n-attr="aria-label:next"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
@@ -162,64 +199,9 @@
   </ol>
 </section>
 
-<section class="section stage" id="berufung">
-  <div class="wrap">
-    <div class="narrow reveal">
-      <h2 data-i18n="ca.h">Consultant für die geistige Ebene.</h2>
-      <p class="lead" data-i18n="ca.p1">Die spirituelle Begleitung war immer ein Teil von mir und wurde mit den Jahren zu meiner Aufgabe. Tarot, Channeling und mediale Wahrnehmung kamen nach und nach dazu.</p>
-      <p data-i18n="ca.p2">Ich möchte dir helfen, den Weg klarer zu erkennen, den du dir für dein Leben gewählt hast. Vorschreiben werde ich ihn dir nicht.</p>
-    </div>
-    <ol class="levels reveal">
-      <li><a href="index2.html#quelle"><strong data-i18n="l1.h">Quelle</strong><span data-i18n="l1.p">Ursprung von allem</span></a></li>
-      <li><a href="index2.html#schoepfer"><strong data-i18n="l2.h">Administratoren, Götter, Schöpfer</strong><span data-i18n="l2.p">schöpferische Instanzen</span></a></li>
-      <li><a href="index2.html#lichtwesen"><strong data-i18n="lx.h">Lichtwesen</strong><span data-i18n="lx.p">Licht für Mensch und Erde</span></a></li>
-      <li><a href="index2.html#seelen"><strong data-i18n="l3.h">Geistige Welt</strong><span data-i18n="l3.p">Wesenheiten und Seelen</span></a></li>
-      <li><a href="index2.html#astral"><strong data-i18n="l4.h">Astrale Ebene</strong><span data-i18n="l4.p">unsere Heimat</span></a></li>
-      <li><a href="index2.html#erde"><strong data-i18n="l5.h">Matrix Erde</strong><span data-i18n="l5.p">das irdische Leben</span></a></li>
-    </ol>
-    <p class="small center" data-i18n="l.s">Die Ebenen, wie ich sie in meiner spirituellen Arbeit wahrnehme.</p>
-    <p class="center"><a class="more on-dark" href="index2.html" data-i18n="l.more">Alle Ebenen im Detail</a></p>
-  </div>
-</section>
-
-<section class="section" id="chakren">
-  <div class="wrap">
-    <div class="narrow center reveal">
-      <h2 data-i18n="ck.h">Dein energetischer Taucheranzug.</h2>
-      <p class="lead" data-i18n="ck.p1">Ein Taucher braucht einen Anzug, um in einer fremden Umgebung zu sein. So stelle ich mir die Chakren vor: Sie umhüllen den Körper und verbinden ihn mit Bewusstsein, Gefühlen und höheren Ebenen.</p>
-    </div>
-    <div class="chakra">
-      <img class="reveal" src="images/chakren.jpg" width="644" height="596" loading="lazy" alt="Mensch, Hund und Katze mit leuchtenden Energiezentren entlang des Körpers (Illustration)" data-i18n-attr="alt:ck.alt">
-      <ol class="chakra-list reveal">
-        <li style="--c:#9C4DCC"><strong data-i18n="c7.h">Kronenchakra</strong><span data-i18n="c7.p">Spiritualität, Verbindung zur Quelle</span></li>
-        <li style="--c:#4F5BD5"><strong data-i18n="c6.h">Stirnchakra</strong><span data-i18n="c6.p">Intuition, innere Erkenntnis</span></li>
-        <li style="--c:#2E9BE6"><strong data-i18n="c5.h">Halschakra</strong><span data-i18n="c5.p">Kommunikation, Ausdruck</span></li>
-        <li style="--c:#3FA34D"><strong data-i18n="c4.h">Herzchakra</strong><span data-i18n="c4.p">Liebe, Mitgefühl</span></li>
-        <li style="--c:#F0C000"><strong data-i18n="c3.h">Solarplexus</strong><span data-i18n="c3.p">Selbstvertrauen, Kraft</span></li>
-        <li style="--c:#F07C1E"><strong data-i18n="c2.h">Sakralchakra</strong><span data-i18n="c2.p">Lebensfreude, Kreativität, Sinnlichkeit</span></li>
-        <li style="--c:#D93A2B"><strong data-i18n="c1.h">Wurzelchakra</strong><span data-i18n="c1.p">Erdung, Sicherheit</span></li>
-      </ol>
-    </div>
-    <p class="small center" data-i18n="ck.s">Auch Tieren werden in manchen Traditionen Chakren zugeschrieben. Die Darstellungen sind spirituelle Modelle, keine anatomisch nachgewiesenen Strukturen.</p>
-  </div>
-</section>
-
-<section class="section stage" id="dualitaet">
-  <div class="wrap">
-    <div class="narrow center reveal">
-      <h2 data-i18n="du.h">Von D1 zu D2.</h2>
-      <p class="lead" data-i18n="du.p1">Ich sehe uns im letzten Abschnitt der alten Dualität. Meinen Auftrag verstehe ich darin, die neue Dualität 2 mit der alten Dualität 1 abzugleichen und die Impulse weiterzugeben.</p>
-    </div>
-    <img class="earth reveal" src="images/erde.jpg" width="672" height="252" loading="lazy" alt="Sonnenaufgang über der Erde (Illustration)" data-i18n-attr="alt:du.alt">
-    <div class="duo">
-      <div class="reveal"><p class="duo-n">D1</p><h3 data-i18n="d1.h">Die Welt der Trennung</h3><p data-i18n="d1.p">Ich und Du. Liebe und Angst. Nähe und Distanz. Gewinn und Verlust. Zugehörigkeit und Trennung.</p></div>
-      <div class="reveal"><p class="duo-n">D2</p><h3 data-i18n="d2.h">Eine neue Verbundenheit</h3><p data-i18n="d2.p">Mehr Bewusstsein. Mehr Verständnis. Mehr Eigenverantwortung. Ein bewussterer Umgang mit Gegensätzen.</p></div>
-    </div>
-    <p class="small center" data-i18n="du.s">D1 und D2 sind Begriffe aus meinem persönlichen spirituellen Weltbild.</p>
-  </div>
-</section>
-
-<section class="section">
+<!-- 06 Werte -->
+<section class="section stage" id="werte">
+  <div class="page-mark"><i aria-hidden="true"></i><span data-i18n="pm.va">Werte</span><b>06</b></div>
   <div class="wrap">
     <h2 class="reveal" data-i18n="va.h">Darauf kannst du dich verlassen.</h2>
     <dl class="values">
@@ -231,7 +213,9 @@
   </div>
 </section>
 
-<section class="section paper-2" id="kontakt">
+<!-- 07 Kontakt -->
+<section class="section" id="kontakt">
+  <div class="page-mark"><i aria-hidden="true"></i><span data-i18n="nav.contact">Kontakt</span><b>07</b></div>
   <div class="wrap contact">
     <div class="reveal">
       <h2 data-i18n="co.h">Es beginnt mit einem Gespräch.</h2>
@@ -252,11 +236,11 @@
       <div class="field">
         <label for="f-topic" data-i18n="fo.topic">Worum geht es?</label>
         <select id="f-topic" name="topic">
-          <option value="ch.h" data-i18n="ch.h">Channeling</option>
-          <option value="ta.h" data-i18n="ta.h">Tarot</option>
-          <option value="fa.h" data-i18n="fa.h">Familienaufstellungen</option>
-          <option value="en.h" data-i18n="en.h">Energetische Arbeit</option>
           <option value="me.h" data-i18n="me.h">Kontakt zur geistigen Welt</option>
+          <option value="ch.h" data-i18n="ch.h">Channeling</option>
+          <option value="en.h" data-i18n="en.h">Energetische Arbeit</option>
+          <option value="fa.h" data-i18n="fa.h">Familienaufstellungen</option>
+          <option value="ta.h" data-i18n="ta.h">Tarot</option>
           <option value="fo.other" data-i18n="fo.other">Allgemeine Frage</option>
         </select>
       </div>
@@ -273,11 +257,12 @@
 
 </main>
 
-<footer class="footer">
+<footer class="footer dark">
+  <div class="page-mark"><i aria-hidden="true"></i><span data-i18n="pm.ft">Fußzeile</span><b>08</b></div>
   <div class="wrap">
     <p data-i18n="ft.d">Meine Angebote sind spirituelle Lebensbegleitung und geben meine persönliche Wahrnehmung und Weltanschauung wieder. Sie ersetzen keine Diagnose oder Behandlung durch ärztliche, psychotherapeutische oder heilpraktische Fachpersonen und sind kein Heilversprechen. Die Bilder sind am Computer erzeugte Illustrationen.</p>
     <div class="footer-row">
-      <span>© 2026 Silke Slootz</span>
+      <span>© 2026 Silke – das Medium</span>
       <a href="impressum.html" data-i18n="ft.imp">Impressum</a>
       <a href="datenschutz.html" data-i18n="ft.priv">Datenschutz</a>
     </div>

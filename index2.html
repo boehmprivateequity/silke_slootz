@@ -3,19 +3,21 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Die sechs Ebenen – Silke Slootz</title>
-<meta name="description" content="Von der Quelle bis zur Matrix Erde: die sechs Ebenen, wie Silke Slootz sie wahrnimmt, und wie sie mit ihnen arbeitet.">
+<title>Die sechs Ebenen · Silke – das Medium</title>
+<meta name="description" content="Von der Quelle bis zur Matrix Erde: die sechs Ebenen, wie Silke sie wahrnimmt, und wie sie mit ihnen arbeitet.">
 <meta name="theme-color" content="#000000">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://silke-slootz.vercel.app/index2.html">
-<meta property="og:title" content="Die sechs Ebenen – Silke Slootz">
+<meta property="og:title" content="Die sechs Ebenen – Silke – das Medium">
 <meta property="og:description" content="Von der Quelle bis zur Matrix Erde">
 <meta property="og:image" content="https://silke-slootz.vercel.app/images/ebenen.jpg">
 <link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="header.css">
 <link rel="stylesheet" href="styles.css">
 <script>document.documentElement.classList.add("js")</script>
 <script src="i18n.js" defer></script>
+<script src="i18n1.js" defer></script>
 <script src="i18n2.js" defer></script>
 <script src="app.js" defer></script>
 </head>
@@ -24,14 +26,15 @@
 
 <header class="header">
   <div class="bar">
-    <a class="brand" href="index.html">Silke Slootz</a>
+    <a class="brand" href="index.html">Silke<span class="brand-sub"> · das Medium</span></a>
     <nav class="nav" id="nav" aria-label="Hauptnavigation" data-i18n-attr="aria-label:nav.label">
       <a href="index.html#leistungen" data-i18n="nav.services">Leistungen</a>
       <a href="#ebenen" aria-current="page" data-i18n="nav.levels">Die Ebenen</a>
+      <a href="index3.html" data-i18n="nav.ways">Wege &amp; Monitor</a>
       <a href="index.html#ueber" data-i18n="nav.about">Über Silke</a>
-      <a href="index.html#weg" data-i18n="nav.way">Mein Weg</a>
-      <a href="index.html#chakren" data-i18n="nav.chakras">Chakren</a>
-      <a href="index.html#dualitaet" data-i18n="nav.duality">D1 &amp; D2</a>
+      <a href="index.html#seelenweg" data-i18n="nav.soul">Weg der Seelen</a>
+      <a href="#chakren" data-i18n="nav.chakras">Chakren</a>
+
       <a href="index.html#kontakt" data-i18n="nav.contact">Kontakt</a>
     </nav>
     <div class="right">
@@ -51,6 +54,7 @@
 <!-- Übersicht -->
 <div class="page" id="ebenen">
   <section class="hero">
+  <div class="page-mark"><i aria-hidden="true"></i><span data-i18n="ov.k">Die Ebenen</span><b>01</b></div>
     <div class="wrap">
       <p class="hero-name" data-i18n="ov.k">Die Ebenen</p>
       <h1 tabindex="-1" data-i18n="ov.h">Verbunden bis zur Quelle.</h1>
@@ -59,6 +63,7 @@
     <img class="scene" src="images/ebenen.jpg" width="1600" height="900" fetchpriority="high" alt="Lichtsäule von der Quelle durch Ringe aus Licht hinab zu einer Frau auf der Erde (Illustration)" data-i18n-attr="alt:ov.alt">
   </section>
   <section class="wrap cards-wrap">
+  <div class="page-mark"><i aria-hidden="true"></i><span data-i18n="pm.sel">Auswahl</span><b>02</b></div>
     <h2 data-i18n="ov.h2">Sechs Ebenen. Wähle eine.</h2>
     <ol class="cards">
       <li><a href="#quelle"><img src="images/ebene-quelle.jpg" width="1600" height="900" loading="lazy" alt=""><strong data-i18n="l1.h">Quelle</strong><span data-i18n="l1.p">Ursprung von allem</span></a></li>
@@ -70,10 +75,43 @@
     </ol>
     <p class="small" data-i18n="ov.s">Diese Seiten beschreiben mein persönliches spirituelles Weltbild. Es lässt sich nicht wissenschaftlich überprüfen.</p>
   </section>
+  <section class="section p2-sec" id="berufung">
+  <div class="page-mark"><i aria-hidden="true"></i><span data-i18n="pm.ca">Berufung</span><b>03</b></div>
+  <div class="wrap">
+    <div class="narrow reveal">
+      <h2 data-i18n="ca.h">Consultant für die geistige Ebene.</h2>
+      <p class="lead" data-i18n="ca.p1">Die spirituelle Begleitung war immer ein Teil von mir und wurde mit den Jahren zu meiner Aufgabe. Tarot, Channeling und mediale Wahrnehmung kamen nach und nach dazu.</p>
+      <p class="ca-p2" data-i18n="ca.p2">Ich möchte dir helfen, den Weg klarer zu erkennen, den du dir für dein Leben gewählt hast. Vorschreiben werde ich ihn dir nicht.</p>
+    </div>
+  </div>
+</section>
+  <section class="section p2-sec" id="chakren">
+  <div class="page-mark"><i aria-hidden="true"></i><span data-i18n="nav.chakras">Chakren</span><b>04</b></div>
+  <div class="wrap">
+    <div class="narrow center reveal">
+      <h2 data-i18n="ck.h">Dein energetischer Taucheranzug.</h2>
+      <p class="lead" data-i18n="ck.p1">Ein Taucher braucht einen Anzug, um in einer fremden Umgebung zu sein. So stelle ich mir die Chakren vor: Sie umhüllen den Körper und verbinden ihn mit Bewusstsein, Gefühlen und höheren Ebenen.</p>
+    </div>
+    <div class="chakra">
+      <img class="reveal" src="images/chakren.jpg" width="644" height="596" loading="lazy" alt="Mensch, Hund und Katze mit leuchtenden Energiezentren entlang des Körpers (Illustration)" data-i18n-attr="alt:ck.alt">
+      <ol class="chakra-list reveal">
+        <li style="--c:#9C4DCC"><strong data-i18n="c7.h">Kronenchakra</strong><span data-i18n="c7.p">Spiritualität, Verbindung zur Quelle</span></li>
+        <li style="--c:#4F5BD5"><strong data-i18n="c6.h">Stirnchakra</strong><span data-i18n="c6.p">Intuition, innere Erkenntnis</span></li>
+        <li style="--c:#2E9BE6"><strong data-i18n="c5.h">Halschakra</strong><span data-i18n="c5.p">Kommunikation, Ausdruck</span></li>
+        <li style="--c:#3FA34D"><strong data-i18n="c4.h">Herzchakra</strong><span data-i18n="c4.p">Liebe, Mitgefühl</span></li>
+        <li style="--c:#F0C000"><strong data-i18n="c3.h">Solarplexus</strong><span data-i18n="c3.p">Selbstvertrauen, Kraft</span></li>
+        <li style="--c:#F07C1E"><strong data-i18n="c2.h">Sakralchakra</strong><span data-i18n="c2.p">Lebensfreude, Kreativität, Sinnlichkeit</span></li>
+        <li style="--c:#D93A2B"><strong data-i18n="c1.h">Wurzelchakra</strong><span data-i18n="c1.p">Erdung, Sicherheit</span></li>
+      </ol>
+    </div>
+    <p class="small center" data-i18n="ck.s">Auch Tieren werden in manchen Traditionen Chakren zugeschrieben. Die Darstellungen sind spirituelle Modelle, keine anatomisch nachgewiesenen Strukturen.</p>
+  </div>
+</section>
 </div>
 
 <!-- 1 Quelle -->
 <article class="page level" id="quelle">
+  <div class="page-mark"><i aria-hidden="true"></i><span data-i18n="l1.h">Quelle</span><b>05</b></div>
   <img class="scene" src="images/ebene-quelle.jpg" width="1600" height="900" loading="lazy" alt="Strahlendes Licht über einer kleinen Figur mit erhobenen Armen (Illustration)" data-i18n-attr="alt:q.alt">
   <div class="wrap level-body">
     <p class="step">1 / 6</p>
@@ -91,6 +129,7 @@
 
 <!-- 2 Schöpfer -->
 <article class="page level" id="schoepfer">
+  <div class="page-mark"><i aria-hidden="true"></i><span data-i18n="l2.h">Administratoren, Götter, Schöpfer</span><b>06</b></div>
   <img class="scene" src="images/ebene-schoepfer.jpg" width="1600" height="900" loading="lazy" alt="Fünf leuchtende Gestalten vor einem goldenen geometrischen Muster (Illustration)" data-i18n-attr="alt:s.alt">
   <div class="wrap level-body">
     <p class="step">2 / 6</p>
@@ -108,6 +147,7 @@
 
 <!-- 3 Lichtwesen -->
 <article class="page level" id="lichtwesen">
+  <div class="page-mark"><i aria-hidden="true"></i><span data-i18n="lx.h">Lichtwesen</span><b>07</b></div>
   <img class="scene" src="images/ebene-lichtwesen.jpg" width="1600" height="900" loading="lazy" alt="Fünf Lichtwesen senden Lichtströme zur Erde (Illustration)" data-i18n-attr="alt:x.alt">
   <div class="wrap level-body">
     <p class="step">3 / 6</p>
@@ -125,6 +165,7 @@
 
 <!-- 4 Geistige Welt -->
 <article class="page level" id="seelen">
+  <div class="page-mark"><i aria-hidden="true"></i><span data-i18n="l3.h">Geistige Welt</span><b>08</b></div>
   <img class="scene" src="images/ebene-seelen.jpg" width="1600" height="900" loading="lazy" alt="Eine Frau, durch einen Lichtstrom mit drei Seelen aus Licht verbunden (Illustration)" data-i18n-attr="alt:g.alt">
   <div class="wrap level-body">
     <p class="step">4 / 6</p>
@@ -142,6 +183,7 @@
 
 <!-- 5 Astral -->
 <article class="page level" id="astral">
+  <div class="page-mark"><i aria-hidden="true"></i><span data-i18n="l4.h">Astrale Ebene</span><b>09</b></div>
   <img class="scene" src="images/ebene-astral.jpg" width="1600" height="900" loading="lazy" alt="Ein Astralkörper aus Licht löst sich von einem liegenden Menschen, verbunden durch eine Lichtschnur (Illustration)" data-i18n-attr="alt:a.alt">
   <div class="wrap level-body">
     <p class="step">5 / 6</p>
@@ -159,6 +201,7 @@
 
 <!-- 6 Erde -->
 <article class="page level" id="erde">
+  <div class="page-mark"><i aria-hidden="true"></i><span data-i18n="l5.h">Matrix Erde</span><b>10</b></div>
   <img class="scene" src="images/ebene-erde.jpg" width="1600" height="900" loading="lazy" alt="Die Erde in einem goldenen Lichtgitter (Illustration)" data-i18n-attr="alt:e.alt">
   <div class="wrap level-body">
     <p class="step">6 / 6</p>
@@ -175,6 +218,7 @@
 </article>
 
 <section class="closing">
+  <div class="page-mark"><i aria-hidden="true"></i><span data-i18n="nav.contact">Kontakt</span><b>11</b></div>
   <div class="wrap center">
     <h2 data-i18n="co.h">Es beginnt mit einem Gespräch.</h2>
     <div class="cta"><a class="btn" href="index.html#kontakt" data-i18n="cta.book">Termin anfragen</a><a class="more on-dark" href="https://wa.me/491791239006" target="_blank" rel="noopener" data-wa>WhatsApp</a></div>
@@ -183,10 +227,11 @@
 </main>
 
 <footer class="footer">
+  <div class="page-mark"><i aria-hidden="true"></i><span data-i18n="pm.ft">Fußzeile</span><b>12</b></div>
   <div class="wrap">
     <p data-i18n="ft.d">Meine Angebote sind spirituelle Lebensbegleitung und geben meine persönliche Wahrnehmung und Weltanschauung wieder. Sie ersetzen keine Diagnose oder Behandlung durch ärztliche, psychotherapeutische oder heilpraktische Fachpersonen und sind kein Heilversprechen. Die Bilder sind am Computer erzeugte Illustrationen.</p>
     <div class="footer-row">
-      <span>© 2026 Silke Slootz</span>
+      <span>© 2026 Silke – das Medium</span>
       <a href="impressum.html" data-i18n="ft.imp">Impressum</a>
       <a href="datenschutz.html" data-i18n="ft.priv">Datenschutz</a>
     </div>

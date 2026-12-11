@@ -68,6 +68,7 @@
   if ($("#gallery")) gallery();
   if ($(".page")) pages();
   if ($("#request")) request();
+  $$("[data-tabs]").forEach(tabs);
   observers();
 
   // Galerie "Mein Weg"
@@ -94,12 +95,18 @@
     function show() {
       var id = location.hash.slice(1);
       if (id === "main") return;
-      var target = all.filter(function (p) { return p.id === id; })[0] || all[0];
+      var inner = id ? document.getElementById(id) : null;
+      var target = all.filter(function (p) { return p.id === id; })[0] || (inner && inner.closest(".page")) || all[0];
       all.forEach(function (p) { p.hidden = p !== target; });
       $$("#nav [aria-current]").forEach(function (a) { a.setAttribute("aria-current", target === all[0] ? "page" : "true"); });
-      window.scrollTo({ top: 0, behavior: "instant" });
       if (!first) (target.querySelector("h1, h2") || main).focus({ preventScroll: true });
+      if (inner && inner !== target) jump(inner); else window.scrollTo({ top: 0, behavior: "instant" });
       first = false;
+    }
+    // Zu einem Abschnitt innerhalb einer Seite springen (z. B. #chakren), auch nachdem Bilder geladen sind
+    function jump(el) {
+      el.scrollIntoView({ behavior: "instant" });
+      if (document.readyState !== "complete") window.addEventListener("load", function () { el.scrollIntoView({ behavior: "instant" }); }, { once: true });
     }
     window.addEventListener("hashchange", show);
     show();
@@ -137,6 +144,32 @@
     });
     dock.observe($("#start"));
     dock.observe($("#kontakt"));
+  }
+
+  // Schritte A bis G: immer nur ein Text sichtbar
+  function tabs(box) {
+    var list = Array.prototype.slice.call(box.querySelectorAll('[role="tab"]'));
+    function pick(tab, focus) {
+      list.forEach(function (t) {
+        var on = t === tab;
+        t.setAttribute("aria-selected", String(on));
+        t.tabIndex = on ? 0 : -1;
+        document.getElementById(t.getAttribute("aria-controls")).hidden = !on;
+      });
+      if (focus) tab.focus();
+    }
+    list.forEach(function (t, i) {
+      t.addEventListener("click", function () { pick(t); });
+      t.addEventListener("keydown", function (e) {
+        var k = e.key, n = null;
+        if (k === "ArrowDown" || k === "ArrowRight") n = list[(i + 1) % list.length];
+        if (k === "ArrowUp" || k === "ArrowLeft") n = list[(i - 1 + list.length) % list.length];
+        if (k === "Home") n = list[0];
+        if (k === "End") n = list[list.length - 1];
+        if (n) { e.preventDefault(); pick(n, true); }
+      });
+    });
+    pick(list.filter(function (t) { return t.getAttribute("aria-selected") === "true"; })[0] || list[0]);
   }
 
   // Anfrage: öffnet WhatsApp mit vorbereitetem Text

@@ -1,0 +1,57 @@
+/* Seite 03: Religionen, Spiritualität, Einheit (Schriften und Farben aus header.css) */
+.p3 { position: relative; padding: clamp(84px, 9vw, 120px) 0 clamp(64px, 8vw, 100px); font-family: var(--sans); }
+.p3 .wrap { width: min(1180px, 100% - 40px); margin-inline: auto; }
+.p3 h1, .p3 h2 { font-family: var(--sans); font-weight: 600; letter-spacing: -.035em; line-height: 1.05; margin: 0; font-size: clamp(2.2rem, 5vw, 3.8rem); }
+.p3-lead { max-width: 44em; margin: 16px 0 0; font-size: clamp(1.05rem, 1.6vw, 1.25rem); line-height: 1.5; }
+.p3-dark { background: #000; color: var(--on-dark); }
+.p3-dark h1 { color: #fff; }
+.p3-dark .p3-lead { color: var(--on-dark-2); }
+.p3-light { background: var(--paper); color: var(--ink); }
+.p3-light .p3-lead { color: var(--ink-2); }
+.p3-dark > .page-mark { color: var(--on-dark-2); }
+.p3-dark > .page-mark b { color: var(--sun); }
+.p3-fig { margin: clamp(24px, 4vw, 40px) 0 0; }
+.p3-svg { display: block; width: 100%; height: auto; }
+.p3-fig figcaption { margin-top: 8px; font-size: .8125rem; color: var(--on-dark-2); }
+.p3-dark .p3-fig { background: #0b0a07; border: 1px solid #2A2720; border-radius: var(--r-tile); padding: clamp(10px, 2vw, 24px); }
+.p3-lbl text { font: 500 15px var(--sans); fill: #E9E1CE; }
+.p3-cap { font: 700 22px var(--sans); fill: #fff; text-anchor: middle; }
+.p3-cap.gold { fill: var(--sun); }
+.p3-sub { font: 500 15px var(--sans); fill: #B9B2A2; text-anchor: middle; }
+.p3-note { font: italic 500 15px var(--sans); fill: #FFF1C4; }
+.p3-key circle { fill: var(--sun); }
+.p3-key text { font: 700 15px var(--sans); fill: #000; text-anchor: middle; }
+.p3-steps { list-style: none; padding: 0; margin: clamp(20px, 3vw, 32px) 0 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 14px; }
+.p3-steps li { background: var(--tile-dark); border-radius: 18px; padding: 18px; }
+.p3-steps b { display: grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; background: var(--sun); color: #000; font-size: .875rem; }
+.p3-steps h3 { margin: 12px 0 0; font-size: 1.125rem; color: #fff; }
+.p3-steps p { margin: 6px 0 0; font-size: .9375rem; line-height: 1.45; color: var(--on-dark-2); }
+.p3-steps li:last-child { background: var(--sun); }
+.p3-steps li:last-child b { background: #000; color: var(--sun); }
+.p3-steps li:last-child h3, .p3-steps li:last-child p { color: #000; }
+
+.p3-ring { max-width: 760px; margin-inline: auto; }
+.p3-node circle:first-child { fill: #15130E; stroke: #F6C945; stroke-width: 1.5; }
+.p3-node text { font: 600 16px var(--sans); fill: #fff; text-anchor: middle; }
+.p3-n { fill: #F6C945; }
+.p3-nt { font: 700 15px var(--sans) !important; fill: #000 !important; }
+.p3-center { font: 700 24px var(--sans); fill: #F6C945; text-anchor: middle; }
+.p3-center.s { font-size: 16px; fill: #E9E1CE; font-weight: 500; }
+.p3-cards { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; margin-top: clamp(24px, 4vw, 40px); align-items: start; }
+.p3-card { background: var(--paper-2); border-radius: 22px; padding: 22px; }
+.p3-card h3 { display: flex; align-items: center; gap: 10px; margin: 0 0 8px; font-size: 1.125rem; line-height: 1.2; color: var(--ink); }
+.p3-card h3 b { flex: none; display: grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; background: #000; color: var(--sun); font-size: .875rem; }
+.p3-card ul { list-style: none; margin: 0; padding: 0; }
+.p3-card li { display: grid; grid-template-columns: 26px minmax(0, 1fr); gap: 8px; padding: 10px 0; border-top: 1px solid var(--line); }
+.p3-num { font-size: .75rem; font-weight: 700; color: var(--gold-ink); padding-top: 3px; font-variant-numeric: tabular-nums; }
+.p3-card strong { font-size: .9375rem; color: var(--ink); }
+.p3-card p { margin: 2px 0 0; font-size: .875rem; line-height: 1.45; color: var(--ink-2); }
+.p3-silke { display: inline-block; font-style: normal; font-size: .6875rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; background: var(--sun); color: #000; border-radius: 999px; padding: 2px 8px; margin-left: 4px; vertical-align: 1px; }
+.p3-note-t { margin: 20px 0 0; font-size: .875rem; color: var(--ink-2); max-width: 60em; }
+@media (max-width: 1000px) { .p3-steps { grid-template-columns: repeat(2, minmax(0, 1fr)); } .p3-steps li:last-child { grid-column: 1 / -1; } .p3-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 640px) {
+  .p3-dark .p3-fig, .p3-ring { overflow-x: auto; }
+  .p3-dark .p3-svg { width: 760px; max-width: none; }
+  .p3-ring .p3-svg { width: 560px; max-width: none; }
+  .p3-steps, .p3-cards { grid-template-columns: minmax(0, 1fr); }
+}

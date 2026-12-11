@@ -1,0 +1,55 @@
+/* Texte der Startseite (Umbau Dezember). Deutsch steht in index.html. */
+(function (add) { Object.keys(add).forEach(function (l) { Object.assign(window.DICT[l], add[l]); }); })({
+  en: {
+    "meta.title": "Silke – Medium in Munich · A bridge between worlds",
+    "meta.desc": "Silke is a medium in Munich. She connects you with the spiritual world and helps you find answers to the great questions of your life.",
+    "nav.soul": "Path of souls", "hero.k": "Medium", "cta.call": "Call Silke", "cta.wa": "Message on WhatsApp",
+    "q.h": "Do you ask yourself these questions, too?", "q1": "Where do I come from?", "q2": "Where do I go when I die?", "q.a": "There are answers to these questions. I receive them from the spiritual world and translate them for you.", "q.cta": "Call me",
+    "br.l4": "The four levels",
+    "b1.h": "Source", "b1.p": "Our origin. Everything comes from it.",
+    "sv.h2": "What I do for you.",
+    "sw.h": "The path of all souls.", "sw.p": "Why is the world the way it is? This is how it has been shown to me in my channelings: the path that all beings walk in the dual world.",
+    "sw.alt": "Diagram: from the Source through separation in Duality 1 to unity in Duality 2",
+    "sw.d1": "Duality 1 (D1) · Separation", "sw.d2": "Duality 2 (D2) · Unity",
+    "sa.h": "The Source creates the dual world", "sa.p": "This is how Duality 1, D1 for short, comes into being.",
+    "sb.h": "The first game is called separation", "sc.h": "The original family", "sc.p": "2 × 7 = 14 aspects join them and form the first group, a kind of family. All the mistakes and games of this original family are passed on to billions of beings.",
+    "sd.h": "Separation becomes too extreme", "sd.p": "Death, murder, infidelity, fear and a lack of harmony. The ego expands, and the we breaks apart.",
+    "se.h": "The programme Unity", "sf.h": "The last ones in D1", "sg.h": "D2 is set up anew", "sw.q": "Where do you stand on this path? Whom did you choose as your partner for this life?",
+    "sw.s": "This diagram shows my spiritual worldview as I receive it in channelings. It is not a scientific statement."
+  },
+  pt: {
+    "meta.title": "Silke – Médium em Munique · Uma ponte entre mundos",
+    "meta.desc": "Silke é médium em Munique. Liga-te ao mundo espiritual e ajuda-te a encontrar respostas para as grandes perguntas da tua vida.",
+    "nav.soul": "Caminho das almas", "hero.k": "Médium", "cta.call": "Ligar à Silke", "cta.wa": "Mensagem por WhatsApp",
+    "q.h": "Também fazes estas perguntas?", "q1": "De onde venho?", "q2": "Para onde vou quando morrer?", "q.a": "Estas perguntas têm resposta. Recebo-as do mundo espiritual e traduzo-as para ti.", "q.cta": "Liga-me",
+    "br.l4": "Os quatro níveis",
+    "b1.h": "Fonte", "b1.p": "A nossa origem. Tudo vem dela.",
+    "sv.h2": "O que faço por ti.",
+    "sw.h": "O caminho de todas as almas.", "sw.p": "Porque é o mundo como é? Foi assim que me foi mostrado nos meus channelings: o caminho que todos os seres percorrem no mundo dual.",
+    "sw.alt": "Esquema: da Fonte, pela separação na Dualidade 1, até à unidade na Dualidade 2",
+    "sw.d1": "Dualidade 1 (D1) · A separação", "sw.d2": "Dualidade 2 (D2) · A unidade",
+    "sa.h": "A Fonte cria o mundo dual", "sa.p": "Assim nasce a Dualidade 1, ou D1.",
+    "sb.h": "O primeiro jogo chama-se separação", "sc.h": "A família original", "sc.p": "Juntam-se 2 × 7 = 14 aspetos, que formam o primeiro grupo, uma espécie de família. Todos os erros e jogos desta família original passam para milhares de milhões de seres.",
+    "sd.h": "A separação torna-se extrema", "sd.p": "Morte, assassínio, infidelidade, medo e falta de harmonia. O ego expande-se e o nós desfaz-se.",
+    "se.h": "O programa Unidade", "sf.h": "Os últimos na D1", "sg.h": "A D2 é configurada de novo", "sw.q": "Onde estás neste caminho? Quem escolheste como parceiro para esta vida?",
+    "sw.s": "Este esquema mostra a minha visão espiritual do mundo, tal como a recebo nos channelings. Não é uma afirmação científica."
+  },
+  es: {
+    "meta.title": "Silke – Médium en Múnich · Un puente entre mundos",
+    "meta.desc": "Silke es médium en Múnich. Te conecta con el mundo espiritual y te ayuda a encontrar respuestas a las grandes preguntas de tu vida.",
+    "nav.soul": "Camino de las almas", "hero.k": "Médium", "cta.call": "Llamar a Silke", "cta.wa": "Mensaje por WhatsApp",
+    "q.h": "¿También te haces estas preguntas?", "q1": "¿De dónde vengo?", "q2": "¿Adónde voy cuando muera?", "q.a": "Estas preguntas tienen respuesta. La recibo del mundo espiritual y la traduzco para ti.", "q.cta": "Llámame",
+    "br.l4": "Los cuatro niveles",
+    "b1.h": "Fuente", "b1.p": "Nuestro origen. De ella viene todo.",
+    "sv.h2": "Lo que hago por ti.",
+    "sw.h": "El camino de todas las almas.", "sw.p": "¿Por qué el mundo es como es? Así se me ha mostrado en mis channelings: el camino que recorren todos los seres en el mundo dual.",
+    "sw.alt": "Esquema: desde la Fuente, a través de la separación en la Dualidad 1, hasta la unidad en la Dualidad 2",
+    "sw.d1": "Dualidad 1 (D1) · La separación", "sw.d2": "Dualidad 2 (D2) · La unidad",
+    "sa.h": "La Fuente crea el mundo dual", "sa.p": "Así nace la Dualidad 1, o D1.",
+    "sb.h": "El primer juego se llama separación", "sc.h": "La familia original", "sc.p": "Se suman 2 × 7 = 14 aspectos que forman el primer grupo, una especie de familia. Todos los errores y juegos de esta familia original se transmiten a miles de millones de seres.",
+    "sd.h": "La separación se vuelve extrema", "sd.p": "Muerte, asesinato, infidelidad, miedo y falta de armonía. El ego se expande y el nosotros se rompe.",
+    "se.h": "El programa Unidad", "sf.h": "Los últimos en la D1", "sg.h": "La D2 se configura de nuevo", "sw.q": "¿Dónde estás tú en este camino? ¿A quién elegiste como pareja para esta vida?",
+    "sw.s": "Este esquema muestra mi visión espiritual del mundo tal como la recibo en los channelings. No es una afirmación científica."
+  },
+  de: {}
+});

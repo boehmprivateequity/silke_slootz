@@ -4,7 +4,7 @@ Richtung: ruhig, großzügig, ein Gedanke pro Abschnitt. Angelehnt an die Gestal
 von Apple-Produktseiten (große Schrift, viel Raum, Wechsel von Schwarz und Hell, Bild als Bühne),
 mit Silkes eigener Farbwelt. Es werden keine Apple-Schriften, -Symbole oder -Bilder verwendet.
 
-Die Werte stehen als CSS-Variablen in `styles.css`.
+Die Werte stehen als CSS-Variablen in `header.css`. Startseite: ungerade Abschnitte weiß, gerade schwarz.
 
 ## Farbe
 | Name | Wert | Rolle |
@@ -41,3 +41,6 @@ Nur `opacity` und `transform`, ruhig, einmalig. Aus bei `prefers-reduced-motion`
 
 ## Sprachen
 Umschalter PT · EN · DE · ES im dunklen Kopfbereich, auch am Handy sichtbar. Deutsch steht in `index.html`, die anderen in `i18n.js`.
+
+## Nummern
+Jeder Abschnitt hat oben links eine Kennung (`.page-mark` in `header.css`): Zeichen, Name, Nummer. Auf jeder Seite ab 01 (Startseite, Ebenen, Wege & Monitor). Neue Abschnitte bekommen die naechste freie Nummer, bestehende Nummern bleiben.
