@@ -35,6 +35,33 @@
     $$(".lang button").forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.lang === lang)); });
     var st = $(".status");
     if (st) st.textContent = "";
+    texts();
+  }
+
+  // Übrige Texte (Seiten ohne data-i18n): deutscher Text -> Übersetzung aus window.TXT
+  var orig = new WeakMap(), origAttr = new WeakMap();
+  function texts() {
+    var map = (window.TXT && window.TXT[lang]) || {};
+    var scope = document.querySelectorAll("header, main, footer, .langnote");
+    Array.prototype.forEach.call(scope, function (root) {
+      var w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null);
+      for (var n = w.nextNode(); n; n = w.nextNode()) {
+        if (n.parentElement.closest("script, style")) continue;
+        var ke = n.parentElement.closest("[data-i18n]");
+        if (ke && DICT[lang] && DICT[lang][ke.dataset.i18n]) continue;
+        if (!orig.has(n)) orig.set(n, n.nodeValue);
+        var o = orig.get(n), k = o.trim();
+        n.nodeValue = (k && map[k]) ? o.replace(k, map[k]) : o;
+      }
+      root.querySelectorAll("[alt], [aria-label], [title]").forEach(function (e) {
+        if (e.hasAttribute("data-i18n-attr")) return;
+        ["alt", "aria-label", "title"].forEach(function (a) {
+          if (!e.hasAttribute(a)) return;
+          var m = origAttr.get(e) || {}; if (!(a in m)) { m[a] = e.getAttribute(a); origAttr.set(e, m); }
+          e.setAttribute(a, map[m[a]] || m[a]);
+        });
+      });
+    });
   }
 
   // Startsprache: Link (?lang=), sonst letzte Wahl, sonst Deutsch
