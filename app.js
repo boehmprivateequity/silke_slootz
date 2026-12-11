@@ -94,6 +94,7 @@
 
   if ($("#gallery")) gallery();
   if ($(".page")) pages();
+  else $$(".page-mark b").forEach(function (b, i) { b.textContent = (i < 9 ? "0" : "") + (i + 1); });
   if ($("#request")) request();
   $$("[data-tabs]").forEach(tabs);
   observers();
@@ -172,8 +173,7 @@
       es.forEach(function (e) { seen[e.target.id] = e.isIntersecting; });
       dockBar.classList.toggle("away", !!(seen.start || seen.kontakt));
     });
-    dock.observe($("#start"));
-    dock.observe($("#kontakt"));
+    ["#start", "#kontakt"].forEach(function (s) { if ($(s)) dock.observe($(s)); });
   }
 
   // Schritte A bis G: immer nur ein Text sichtbar

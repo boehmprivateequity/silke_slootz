@@ -654,3 +654,16 @@ details p { color: var(--on-dark); padding-bottom: 12px; }
 .step-blocks .ask .btn { margin-top: 20px; align-self: flex-start; background: #000; color: var(--sun); }
 @media (max-width: 960px) { .step-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); } .step-blocks { grid-template-columns: minmax(0, 1fr); } }
 @media (max-width: 520px) { .step-cards { grid-template-columns: minmax(0, 1fr); } .step-ov .sw-chart { overflow-x: auto; } .step-ov .sw-chart svg { width: 600px; max-width: none; } .step-chips a { width: 36px; height: 36px; } }
+
+/* Seitentitel der Unterseiten (Page02, Page04, Page05) in der Größe der Abschnittstitel */
+h1.as-h2 { font-family: var(--sans); font-size: clamp(2.1rem, 5.4vw, 3.5rem); letter-spacing: -.028em; line-height: 1.08; }
+.p4-silke h2 { font-family: var(--sans); }
+/* Page02 Leistungen: große Karten, Bild links, ganzer Text rechts */
+.svc-page .svc-list { grid-template-columns: minmax(0, 1fr); gap: 18px; }
+.svc-page .svc { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); }
+.svc-page .svc img { aspect-ratio: auto; height: 100%; min-height: 240px; }
+.svc-page .svc > div { padding: clamp(20px, 3vw, 36px); }
+.svc-page .svc h3 { font-size: clamp(1.35rem, 2.4vw, 1.75rem); }
+.svc-page .svc > div > p { font-size: 1.0625rem; }
+.svc-page .svc-more p { font-size: 1rem; line-height: 1.55; color: var(--on-dark); margin-top: 12px; }
+@media (max-width: 700px) { .svc-page .svc { grid-template-columns: minmax(0, 1fr); } .svc-page .svc img { min-height: 0; aspect-ratio: 16 / 9; } }
