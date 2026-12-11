@@ -670,3 +670,5 @@ h1.as-h2 { font-family: var(--sans); font-size: clamp(2.1rem, 5.4vw, 3.5rem); le
 
 /* Page03: Wege der Spiritualität unter der Übersicht, heller Hintergrund */
 .p3-wege { background: #faf7ef; color: #29241e; }
+.p3-wege details p { color: #29241e; padding-bottom: 0; }
+.p3-wege .group small { color: #79643a; }
