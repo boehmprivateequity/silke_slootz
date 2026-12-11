@@ -1,0 +1,202 @@
+/* Chinesisch (简体中文), Teil 3 */
+window.ZH = window.ZH || {};
+(function (Z) {
+var W = [
+ ["Mediumistic counselling & channeling","灵媒咨询与通灵"],
+ ["Spiritual support after a loss","失去之后的灵性陪伴"],
+ ["Tarot, astrology & numerology","塔罗、占星与数字命理"],
+ ["Coaching & constellation work","教练与系统排列"],
+ ["Meditation & energy work","冥想与能量工作"],
+ ["Rituals & ceremonies","仪式与典礼"],
+ ["Spiritual interior design","灵性空间设计"],
+ ["Theme evenings & discussion circles","主题之夜与分享圈"],
+ ["Workshops & training","工作坊与培训"],
+ ["Retreats & spiritual journeys","静修与灵性之旅"],
+ ["Memberships & regular groups","会员与固定小组"],
+ ["Books & digital products","书籍与数字产品"],
+ ["Podcasts, videos & newsletters","播客、视频与通讯"],
+ ["Selling spiritual products","销售灵性用品"],
+ ["Offers for hotels & companies","面向酒店与企业的服务"]
+];
+W.forEach(function (w, i) {
+  var n = (i < 9 ? "0" : "") + (i + 1);
+  Z[w[0]] = w[1];
+  Z[n + " " + w[0]] = n + " " + w[1];
+  Z[n + " · " + w[0]] = n + " · " + w[1];
+  Z["Path " + n + " · " + w[0]] = "道路 " + n + " · " + w[1];
+});
+Z["Signpost"]="路标";
+Z["The interactive signpost"]="互动路标";
+Z["One centre, three paths."]="一个中心，三条道路。";
+Z["If you want to find your way, start with a question: are you looking for personal support, a shared experience or something you can take with you? Choose a point in the circle."]="如果你想找到方向，先问自己一个问题：你在寻找个人陪伴、共同的体验，还是可以带走的东西？在圆圈中选择一个点。";
+Z["01–07 · Personal support"]="01–07 · 个人陪伴";
+Z["08–11 · Experiencing & learning together"]="08–11 · 共同体验与学习";
+Z["12–15 · Passing on knowledge & objects"]="12–15 · 传递知识与物品";
+Z["Personalities ↓"]="人物 ↓";
+Z["Atlas of religions ↓"]="宗教地图 ↓";
+Z["Signpost with 15 clickable paths"]="带有 15 条可点击道路的路标";
+Z["Monitor"]="监测";
+Z["The consciousness monitor"]="意识监测";
+Z["What moves us right now?"]="此刻是什么在触动我们？";
+Z["What people read leaves traces. I place the interest in spiritual topics next to two rhythms you can observe yourself: the sun and the moon. What these observations mean to you is up to you."]="人们阅读的内容会留下痕迹。我把对灵性主题的兴趣与两个你可以亲自观察的节律并列：太阳和月亮。这些观察对你意味着什么，由你自己决定。";
+Z["Wikipedia · German-language edition"]="维基百科 · 德语版";
+Z["Reading interest over time"]="阅读兴趣的变化";
+Z["Full view ↗"]="全屏查看 ↗";
+Z["Topic index"]="主题指数";
+Z["Embedded archive"]="内置存档";
+Z["Height of the sun · Munich"]="太阳高度 · 慕尼黑";
+Z["Height above the horizon"]="地平线以上的高度";
+Z["Moonlight · worldwide"]="月光 · 全球";
+Z["Illuminated share of the moon's disc"]="月面被照亮的比例";
+Z["Load current values from Wikipedia"]="从维基百科加载最新数据";
+Z["Pause display"]="暂停显示";
+Z["How I calculate the values"]="我如何计算这些数值";
+Z["Each topic index refers to a single article in the German-language Wikipedia. 100 points equal its average daily views over the previous 28 calendar days. 120 points mean 20% more views. The change from the previous day is shown in index points. The time series shows up to 30 completed days in UTC. Periods with gaps stay empty."]="每个主题指数对应德语维基百科中的一篇文章。100 点等于其前 28 个日历日的日均浏览量。120 点表示浏览量高出 20%。与前一天相比的变化以指数点显示。时间序列最多显示 30 个已结束的日子（UTC）。有缺口的时段保持空白。";
+Z["The count covers page views in the Wikimedia category “user” across all access methods. Repeat views are possible. The values describe reading interest in the articles. Global consciousness, personal beliefs and the number of people meditating cannot be derived from them."]="统计涵盖维基媒体“用户”类别中所有访问方式的页面浏览量，可能包含重复浏览。这些数值描述的是对文章的阅读兴趣，无法从中推断全球意识、个人信仰或冥想人数。";
+Z["When you open the page you see the saved archive series. Only after your click, and hourly after that, does the page ask Wikimedia for the latest daily figures. Single days with unusually many views raise the average and make the following days look low. Without a connection, the dated archive series appears where available. The height of the sun and the illuminated share of the moon are approximated astronomically every second. The height of the sun applies to Munich city centre (48.14° N, 11.58° E). The moon share describes the geometry regardless of weather and local visibility."]="打开页面时，你看到的是已保存的存档数据。只有在你点击之后，以及此后每小时，页面才会向维基媒体请求最新的每日数据。浏览量异常多的单日会拉高平均值，使随后几天看起来偏低。没有网络连接时，会显示带日期的存档数据（如有）。太阳高度和月面被照亮的比例每秒按天文方法近似计算。太阳高度适用于慕尼黑市中心（北纬 48.14°，东经 11.58°）。月亮比例描述的是几何关系，与天气和当地能见度无关。";
+Z["SunCalc, astronomical model"]="SunCalc，天文模型";
+Z["Enable JavaScript for the live figures. You can read all 15 explanations without JavaScript as well."]="请启用 JavaScript 以查看实时数据。不启用 JavaScript 也可以阅读全部 15 条说明。";
+Z["Interactive consciousness monitor"]="互动意识监测";
+Z["Consciousness monitor in full view"]="全屏意识监测";
+Z["The 15 paths"]="15 条道路";
+Z["My signpost"]="我的路标";
+Z["15 forms of spiritual work."]="15 种灵性工作形式。";
+Z["I arrange them by what you actually receive: personal time, a shared experience or something to take with you. Open an area to see an example and the usual form of payment."]="我按你实际得到的东西来排列：个人时间、共同体验，或可以带走的东西。打开一个范畴，即可看到示例和常见的付费方式。";
+Z["One-to-one support"]="一对一陪伴";
+Z["Experiencing & learning together"]="共同体验与学习";
+Z["Passing on knowledge & objects"]="传递知识与物品";
+Z["What you pay for"]="你为什么付费";
+Z["Sometimes inner images help to look at a question from another direction. In channeling I describe what I personally perceive. You decide what of it has meaning for you."]="有时，内在画面能帮助你从另一个角度看待问题。在通灵中，我描述我个人所感知的。哪些对你有意义，由你决定。";
+Z["A fee for an agreed session time."]="按约定的咨询时长收费。";
+Z["Perhaps you would like to talk about a dream in which you met someone who has died. In a protected conversation, how you interpret the experience can stay open."]="也许你想谈谈一个梦，梦里你遇见了一位已故的人。在受保护的谈话中，你如何诠释这段经历可以保持开放。";
+Z["Time for a one-to-one conversation and its preparation."]="一对一谈话及其准备的时间。";
+Z["Card images, birth charts and numbers are three different languages of symbols. With tarot I like to start by asking which detail of a card you notice first."]="牌面、星盘和数字是三种不同的象征语言。用塔罗时，我喜欢先问你最先注意到牌上的哪个细节。";
+Z["Individual reading, written report or voucher."]="个人解读、书面报告或礼券。";
+Z["When a family situation keeps feeling the same, figures in the room can make relationships visible. A change of position invites you to try out another point of view."]="当家庭状况总是给人同样的感觉时，空间中的代表可以让关系变得可见。换一个位置，邀请你尝试另一种视角。";
+Z["Individual session, place in a group or series of sessions."]="个人疗程、团体名额或系列疗程。";
+Z["Some people find their way in through stillness, others through sound or movement. In my energy work you rest, fully clothed, on a treatment couch."]="有些人通过寂静找到入口，有些人通过声音或动作。在我的能量工作中，你穿着衣服躺在理疗床上休息。";
+Z["Individual session, course fee or multi-session card."]="单次疗程、课程费用或多次卡。";
+Z["A farewell, a union or a new beginning sometimes needs a form. A ritual guide develops words, gestures and a sequence with you that suit the occasion."]="告别、结合或新的开始有时需要一种形式。仪式引导者会与你一起设计适合这一场合的话语、动作和流程。";
+Z["Flat fee for preliminary talk, design and delivery."]="包含前期谈话、设计和执行的统一费用。";
+Z["How do you want to feel when you enter a room? In space harmony or feng shui consultations, light, pathways, objects and their personal meaning can become the starting point."]="走进一个房间时，你希望有什么样的感受？在空间和谐或风水咨询中，光线、动线、物品及其个人意义都可以成为出发点。";
+Z["On-site consultation or design concept per room."]="现场咨询或按房间收费的设计方案。";
+Z["In a circle you can listen before you share anything yourself. An evening about farewell and connectedness leaves room for different experiences."]="在分享圈中，你可以先倾听，再分享自己。一个关于告别与联结的夜晚，为不同的经历留出空间。";
+Z["Participation fee or the organiser's fee."]="参加费或主办方的费用。";
+Z["Anyone who wants to deepen a method needs practice and feedback. In a tarot course, for example, the same card can be read first alone and then in conversation."]="想深入学习一种方法的人需要练习和反馈。例如在塔罗课上，同一张牌可以先独自解读，再在交流中解读。";
+Z["Fee per workshop, course or training module."]="按工作坊、课程或培训模块收费。";
+Z["A shared day of silence or a guided walk creates time outside everyday life. When comparing, check what is included in the price."]="一起度过的静默日或有引导的散步，能创造日常之外的时间。比较时，请看清价格包含哪些内容。";
+Z["Participation fee or fee for the course leader."]="参加费或课程带领者的费用。";
+Z["A monthly meditation circle thrives on people meeting again. Some groups add exercises to do at home."]="每月一次的冥想圈因人们的再次相聚而充满活力。有些小组还会布置在家做的练习。";
+Z["Monthly or annual fee."]="月费或年费。";
+Z["A journal accompanies you at your desk, a guided audio meditation on a walk. You can use both again and again at your own pace."]="日记本在书桌旁陪伴你，有声引导冥想在散步时陪伴你。两者你都可以按自己的节奏反复使用。";
+Z["Single purchase, download or access to a recorded course."]="单次购买、下载或录播课程的访问权限。";
+Z["A conversation lets you hear how someone thinks. Some formats stay freely available, others offer in-depth episodes to their subscribers."]="一段对话能让你听到一个人如何思考。有些形式免费开放，有些则为订阅者提供深度内容。";
+Z["Subscription, sponsorship or advertising revenue."]="订阅、赞助或广告收入。";
+Z["From a singing bowl to a deck of cards, this is about a concrete object. Material, origin and handling help you choose."]="从颂钵到一副卡牌，这里讲的是具体的物品。材质、来源和使用方法能帮助你选择。";
+Z["Sales revenue minus purchasing and other costs."]="销售收入减去采购及其他成本。";
+Z["A hotel can book a morning meditation for its guests. Here the group experiences the offer together while the host provides the organisational setting."]="酒店可以为客人预订晨间冥想。团体一起体验，由主办方提供组织框架。";
+Z["Agreed fee from the company or organiser."]="由企业或主办方支付的约定费用。";
+Z["What you will find with me"]="在我这里你会找到什么";
+Z["In Munich I work with channeling, tarot, family constellations and energy work. After a farewell we can talk about what is on your mind. The first 40 days have a personal spiritual meaning for me. A conversation is also possible later. I cannot promise you contact with the deceased."]="我在慕尼黑提供通灵、塔罗、家庭系统排列和能量工作。告别之后，我们可以聊聊你心里的事。对我来说，最初的 40 天有着个人的灵性意义，之后也可以谈。我无法向你承诺与逝者的联系。";
+Z["Ask me for a conversation →"]="预约一次谈话 →";
+Z["Personalities"]="人物";
+Z["People & ideas"]="人与思想";
+Z["Who shaped these paths?"]="是谁塑造了这些道路？";
+Z["For each of my three areas I introduce two people. The assignment shows one part of their work. Information on people active today is as of November 2026."]="我为三个范畴各介绍两位人物。归类只反映他们工作的一部分。在世人物的信息截至 2026 年 11 月。";
+Z["Personal support"]="个人陪伴";
+Z["Deceased · 1503–1566"]="已故 · 1503–1566";
+Z["Deceased · 1926–2022"]="已故 · 1926–2022";
+Z["Deceased · 1878–1951"]="已故 · 1878–1951";
+Z["Living & active · 2026"]="在世并活跃 · 2026";
+Z["Biography or work ↗"]="传记或作品 ↗";
+Z["The French physician and astrologer published a collection of prophetic verses in 1555. Their ambiguous images still occupy readers today. His fame shows the role interpretation played in European history."]="这位法国医生兼占星家于 1555 年出版了一部预言诗集。其中模棱两可的意象至今仍吸引着读者。他的名声显示了解读在欧洲历史中扮演的角色。";
+Z["The tarot author compares card images from different decks. In her readings you can see how a different image on the same card raises new questions. For 2026 she documents her workshop work."]="这位塔罗作者比较不同牌组的牌面。在她的解读中可以看到，同一张牌的不同画面会引出新的问题。2026 年她记录了自己的工作坊。";
+Z["The Vietnamese Zen master made walking meditation known around the world. At Plum Village, mindful walking became a shared everyday practice."]="这位越南禅师让行禅闻名世界。在梅村，正念行走成为大家共同的日常修习。";
+Z["The American meditation teacher teaches metta, the practice of loving-kindness. In her workshops an abstract attitude becomes a concrete exercise you can repeat in everyday life."]="这位美国冥想老师教授慈心禅（metta）。在她的工作坊里，抽象的态度变成了可以在日常生活中反复练习的具体方法。";
+Z["The illustrator designed the images of the tarot deck known today as Rider-Waite-Smith. Her narrative scenes on the number cards in particular shape how people read and pass on tarot."]="这位插画家设计了今天被称为韦特-史密斯塔罗的牌面。尤其是她在数字牌上绘制的叙事场景，影响了人们解读和传承塔罗的方式。";
+Z["The author of “The Power of Now” also shares his thoughts on presence in digital talks and livestreams. This makes an oral teaching accessible beyond the event room."]="《当下的力量》的作者也通过线上讲座和直播分享他对临在的思考，让口传的教导走出活动现场。";
+Z["Atlas of religions"]="宗教地图";
+Z["Atlas of religions · Worldwide"]="宗教地图 · 全球";
+Z["What people believe."]="人们信仰什么。";
+Z["When I look at religions side by side, I ask about their origins, their stories and their lived practice. Here you will find 16 selected traditions and families of traditions. Within each you will meet different voices."]="当我把各宗教并列来看时，我会问它们的起源、故事和实际的修行。这里收录了 16 个精选的传统和传统家族，每一个内部都有不同的声音。";
+Z["How to read the figures"]="如何理解这些数字";
+Z["Worldwide estimates of affiliation for the reference year 2020, rounded, from the World Religion Database (published by Britannica, retrieved 2024). They record affiliation, while personal belief and active practice may differ. Especially for Shinto and Chinese traditions, results depend strongly on multiple affiliation and survey method. The sizes are historical estimates. ¹ For Yazidism a separate estimate of around 500,000 from a 2021 country report applies. The overview is a selection, not a complete list."]="以 2020 年为基准年的全球信众估计，已取整，来源为世界宗教数据库（由大英百科全书发布，2024 年检索）。数据记录的是归属，个人信仰和实际修行可能不同。尤其是神道教和中国传统宗教，结果在很大程度上取决于多重归属和调查方法。数字为历史估计。¹ 雅兹迪教另采用 2021 年一份国别报告中约 50 万人的估计。本概览为精选，并非完整列表。";
+Z["Population figures · Britannica / WRD ↗"]="人口数据 · 大英百科全书 / WRD ↗";
+Z["Traditions · Harvard Pluralism Project ↗"]="传统 · 哈佛多元主义项目 ↗";
+Z["Yazidism · country report ↗"]="雅兹迪教 · 国别报告 ↗";
+Z["Search the atlas of religions"]="搜索宗教地图";
+Z["Name, region or term"]="名称、地区或术语";
+Z["16 entries"]="16 个条目";
+Z["A core idea"]="核心理念";
+Z["2.52 bn"]="25.2 亿";
+Z["1.90 bn"]="19.0 亿";
+Z["1.09 bn"]="10.9 亿";
+Z["531 m"]="5.31 亿";
+Z["458 m"]="4.58 亿";
+Z["288 m"]="2.88 亿";
+Z["29.3 m"]="2930 万";
+Z["14.8 m"]="1480 万";
+Z["9.2 m"]="920 万";
+Z["8.8 m"]="880 万";
+Z["6.3 m"]="630 万";
+Z["2.8 m"]="280 万";
+Z["1st century AD · Judea and Galilee"]="公元 1 世纪 · 犹太地与加利利";
+Z["Arose in the Jewish world of Jesus and his first communities."]="产生于耶稣及其最早信众所处的犹太世界。";
+Z["At its centre are the life, death and resurrection of Jesus Christ. Love of neighbour, prayer and shared worship unite many churches."]="核心是耶稣基督的生平、死亡与复活。爱邻人、祈祷和共同敬拜将许多教会联系在一起。";
+Z["7th century AD · Mecca and Medina, Arabia"]="公元 7 世纪 · 阿拉伯半岛的麦加与麦地那";
+Z["Muslims trace the Quran back to revelations to Muhammad."]="穆斯林认为《古兰经》源自对穆罕默德的启示。";
+Z["Belief in the one God is combined with prayer, care for those in need, fasting and pilgrimage."]="信仰独一的神，并结合礼拜、济贫、斋戒和朝觐。";
+Z["Since the 2nd millennium BC · South Asia"]="自公元前 2 千纪 · 南亚";
+Z["Vedic and regional traditions intertwined over centuries."]="吠陀传统与地方传统在几个世纪中交织融合。";
+Z["Dharma, karma and liberation play a role in many schools. Devotion, knowledge and ritual practice open different paths."]="法、业和解脱在许多派别中都很重要。虔信、智慧和仪式修行开辟了不同的道路。";
+Z["Around 5th century BC · northern Indian subcontinent"]="约公元前 5 世纪 · 印度次大陆北部";
+Z["Communities formed around the teachings of Siddhartha Gautama, the Buddha."]="围绕悉达多·乔达摩（佛陀）的教导形成了僧团。";
+Z["How does suffering arise, and how can it be overcome? Ethics, meditation and insight are at the heart of many Buddhist paths."]="苦如何产生，又如何能够止息？戒、定、慧是许多佛教道路的核心。";
+Z["Chinese folk traditions"]="中国民间信仰";
+Z["Over thousands of years · China"]="数千年间 · 中国";
+Z["Local temple cults, family rituals and seasonal festivals developed regionally."]="地方庙宇信仰、家庭祭祀和岁时节庆在各地发展。";
+Z["Honouring ancestors, worshipping local deities and caring for the bonds between family, community and cosmos. The forms differ from place to place."]="敬祖、祭祀地方神明，并维护家庭、社群与天地之间的联系。形式因地而异。";
+Z["Indigenous and ethnic religions"]="原住民与民族宗教";
+Z["Many origins · worldwide"]="多种起源 · 全球";
+Z["This statistical umbrella category covers independent traditions, especially in Africa. Each has its own history."]="这一统计上的总类涵盖许多独立的传统，尤其在非洲，每一个都有自己的历史。";
+Z["In individual traditions, kinship, land, ancestors or oral tradition are central. No common teaching can be derived from this."]="在各个传统中，亲属、土地、祖先或口述传统占据核心地位，但无法从中归纳出共同的教义。";
+Z["Sikhism"]="锡克教";
+Z["Late 15th century · Punjab, South Asia"]="15 世纪末 · 南亚旁遮普";
+Z["Guru Nanak and the gurus who followed him shaped the community."]="古鲁那纳克及其后的历代古鲁塑造了这个群体。";
+Z["Remembering the one God, honest work and sharing with others. The free communal meal, langar, makes equality tangible."]="铭记独一的神、诚实劳动、与他人分享。免费的共同餐（兰加）让平等变得具体可感。";
+Z["Spiritism and Spiritualism"]="通灵论与唯灵论";
+Z["19th century · USA and France"]="19 世纪 · 美国与法国";
+Z["Modern Spiritualism took shape in the USA. In France, Allan Kardec systematised Spiritism."]="现代唯灵论在美国成形。在法国，阿兰·卡甸将通灵论系统化。";
+Z["Personal survival after death and possible contact with the deceased are part of these movements' beliefs. Their ideas of rebirth differ."]="死后个人的延续以及与逝者联系的可能，是这些运动信仰的一部分。它们对轮回的看法各不相同。";
+Z["1st millennium BC, with older roots · southern Levant"]="公元前 1 千纪，根源更早 · 黎凡特南部";
+Z["Among other things, rabbinic Judaism and its many forms developed from the traditions of ancient Israel."]="拉比犹太教及其多种形式等，均从古代以色列的传统中发展而来。";
+Z["Torah, interpretation and lived community shape Jewish life. Holy days such as the Sabbath bring together remembrance, family and religious practice."]="《妥拉》、经典诠释和共同生活塑造了犹太人的生活。安息日等圣日把纪念、家庭和宗教实践结合在一起。";
+Z["Bahá’í Faith"]="巴哈伊信仰";
+Z["19th century · Persia, today Iran, and Ottoman Iraq"]="19 世纪 · 波斯（今伊朗）与奥斯曼帝国治下的伊拉克";
+Z["It emerged from the Bábí movement. In 1863 in Baghdad, Bahá’u’lláh declared his claim to be a messenger of God."]="它源于巴布运动。1863 年，巴哈欧拉在巴格达宣布自己是神的使者。";
+Z["The unity of humanity, equality and the idea of progressive religious revelation."]="人类一体、平等，以及渐进启示的理念。";
+Z["Daoism"]="道教";
+Z["From around the 4th–3rd century BC · China"]="约公元前 4–3 世纪起 · 中国";
+Z["Early texts describe the Dao. Organised religious communities arose, among other times, in the 2nd century AD."]="早期文本描述了“道”。有组织的宗教团体于公元 2 世纪等时期出现。";
+Z["Living in harmony with the Dao, the Way. Depending on the school, this includes rituals, meditation, inner cultivation and effortless action."]="与道和谐共处。依派别不同，包括科仪、静坐、内修和无为。";
+Z["Confucian traditions"]="儒家传统";
+Z["6th–5th century BC · State of Lu, today's China"]="公元前 6–5 世纪 · 鲁国（今中国）";
+Z["Confucius and later scholars developed a religious and ethical teaching tradition."]="孔子及后世学者发展出一套宗教与伦理的教化传统。";
+Z["Humaneness, learning and responsible relationships are cultivated through practice and ritual."]="通过实践和礼仪培养仁、学以及负责任的人伦关系。";
+Z["Jainism"]="耆那教";
+Z["Traceable in the 1st millennium BC · northern India"]="可追溯至公元前 1 千纪 · 印度北部";
+Z["In the tradition, Mahavira is regarded as the 24th Tirthankara of an older line of teachers."]="在传统中，大雄被视为更古老导师传承中的第 24 位祖师（蒂尔丹嘉拉）。";
+Z["Non-violence towards living beings, self-discipline and freeing the soul from karmic bondage."]="对一切生命不伤害、自律，以及使灵魂从业的束缚中解脱。";
+Z["Shinto"]="神道教";
+Z["Early local cults · Japanese archipelago"]="早期地方信仰 · 日本列岛";
+Z["Local and family cults were later grouped together under the name Shinto."]="地方和家族信仰后来被统称为神道。";
+Z["At the centre are relationships with kami, shrines, purification and community festivals. Many people combine this with Buddhist practice."]="核心是与神（kami）的关系、神社、净化和社区祭典。许多人同时也修习佛教。";
+Z["Zoroastrianism"]="琐罗亚斯德教";
+Z["Antiquity · Iranian cultural area"]="古代 · 伊朗文化圈";
+Z["The tradition refers to Zarathustra. His lifetime and the exact place of his work are disputed."]="这一传统追溯至查拉图斯特拉。他的生卒年代和具体活动地点存在争议。";
+Z["Worship of Ahura Mazda and personal responsibility for truthful thought, speech and action."]="崇拜阿胡拉·马兹达，并对真实的思想、言语和行为负个人责任。";
+Z["Yazidism"]="雅兹迪教";
+Z["Older regional roots, formative phase in the 12th century · northern Mesopotamia"]="有更古老的地区根源，12 世纪为形成期 · 美索不达米亚北部";
+Z["The community developed around Sheikh Adi, among others. Lalish in today's Iraq is its most important sanctuary."]="这个群体主要围绕谢赫·阿迪等人发展起来。位于今伊拉克的拉利什是其最重要的圣地。";
+Z["Belief in one creator and seven angels, especially Tawûsê Melek, is combined with oral tradition and pilgrimage."]="信仰一位造物主和七位天使，尤其是孔雀天使（Tawûsê Melek），并结合口述传统和朝圣。";
+})(window.ZH);

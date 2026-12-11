@@ -53,9 +53,9 @@
         var o = orig.get(n), k = o.trim();
         n.nodeValue = (k && map[k]) ? o.replace(k, map[k]) : o;
       }
-      root.querySelectorAll("[alt], [aria-label], [title]").forEach(function (e) {
+      root.querySelectorAll("[alt], [aria-label], [title], [placeholder]").forEach(function (e) {
         if (e.hasAttribute("data-i18n-attr")) return;
-        ["alt", "aria-label", "title"].forEach(function (a) {
+        ["alt", "aria-label", "title", "placeholder"].forEach(function (a) {
           if (!e.hasAttribute(a)) return;
           var m = origAttr.get(e) || {}; if (!(a in m)) { m[a] = e.getAttribute(a); origAttr.set(e, m); }
           e.setAttribute(a, map[m[a]] || m[a]);
