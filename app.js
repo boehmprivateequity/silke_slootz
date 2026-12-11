@@ -125,6 +125,9 @@
       var inner = id ? document.getElementById(id) : null;
       var target = all.filter(function (p) { return p.id === id; })[0] || (inner && inner.closest(".page")) || all[0];
       all.forEach(function (p) { p.hidden = p !== target; });
+      // Abschnittsnummern der sichtbaren Ansicht fortlaufend zählen (01, 02 …)
+      var n = 0;
+      $$(".page-mark b").forEach(function (b) { var pg = b.closest(".page"); if (pg && pg.hidden) return; n++; b.textContent = (n < 10 ? "0" : "") + n; });
       $$("#nav [aria-current]").forEach(function (a) { a.setAttribute("aria-current", target === all[0] ? "page" : "true"); });
       if (!first) (target.querySelector("h1, h2") || main).focus({ preventScroll: true });
       if (inner && inner !== target) jump(inner); else window.scrollTo({ top: 0, behavior: "instant" });
