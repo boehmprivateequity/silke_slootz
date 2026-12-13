@@ -708,3 +708,8 @@ h1.as-h2 { font-family: var(--sans); font-size: clamp(2.1rem, 5.4vw, 3.5rem); le
 .svc-sec:not(.stage) .svc-bul li::marker { color: var(--gold-ink); }
 .svc-cta { margin-top: 24px; }
 @media (max-width: 800px) { .svc-row { grid-template-columns: minmax(0, 1fr); } .svc-sec.flip .svc-row > img { order: 0; } }
+
+.svc-tiles a { position: relative; }
+.svc-tiles .st-nr { position: absolute; top: 8px; left: 8px; z-index: 1; display: grid; place-items: center; min-width: 32px; height: 32px; padding: 0 7px; border-radius: 999px; background: var(--sun); color: #12305c; font-weight: 700; font-size: .8125rem; font-variant-numeric: tabular-nums; box-shadow: 0 2px 8px rgba(4,14,32,.3); }
+.svc-tiles .st-btn { font-size: .875rem; line-height: 1.2; }
+.svc-row .svc-sub { margin-top: 26px; font-size: 1.25rem; }
