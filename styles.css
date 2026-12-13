@@ -677,7 +677,7 @@ h1.as-h2 { font-family: var(--sans); font-size: clamp(2.1rem, 5.4vw, 3.5rem); le
 .svc-page .svc-bul li { font-size: 1rem; line-height: 1.45; color: var(--on-dark); list-style: disc; }
 .svc-page .svc-bul li::marker { color: var(--sun); }
 
-/* Über Silke: ganzes Foto groß über dem Text */
-.about { grid-template-columns: minmax(0, 1fr); gap: clamp(28px, 4vw, 48px); }
-.about .portrait { width: 100%; height: auto; aspect-ratio: 1360 / 768; object-fit: cover; }
-@media (max-width: 760px) { .about .portrait { width: 100%; } }
+/* Über Silke: ganzes Foto links, Text rechts */
+.about { grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: clamp(28px, 4vw, 56px); align-items: start; }
+.about .portrait { width: 100%; height: auto; aspect-ratio: 1360 / 768; object-fit: contain; margin-top: 6px; }
+@media (max-width: 900px) { .about { grid-template-columns: minmax(0, 1fr); } .about .portrait { max-width: 520px; } }
