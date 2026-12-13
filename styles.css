@@ -676,3 +676,8 @@ h1.as-h2 { font-family: var(--sans); font-size: clamp(2.1rem, 5.4vw, 3.5rem); le
 .svc-page .svc-bul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 4px; }
 .svc-page .svc-bul li { font-size: 1rem; line-height: 1.45; color: var(--on-dark); list-style: disc; }
 .svc-page .svc-bul li::marker { color: var(--sun); }
+
+/* Über Silke: ganzes Foto groß über dem Text */
+.about { grid-template-columns: minmax(0, 1fr); gap: clamp(28px, 4vw, 48px); }
+.about .portrait { width: 100%; height: auto; aspect-ratio: 1360 / 768; object-fit: cover; }
+@media (max-width: 760px) { .about .portrait { width: 100%; } }
