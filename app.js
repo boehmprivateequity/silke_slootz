@@ -94,7 +94,7 @@
 
   if ($("#gallery")) gallery();
   if ($(".page")) pages();
-  else $$(".page-mark b").forEach(function (b, i) { b.textContent = (i < 9 ? "0" : "") + (i + 1); });
+  else { $$(".page-mark b").forEach(function (b, i) { b.textContent = (i < 9 ? "0" : "") + (i + 1); }); anchor(); }
   if ($("#request")) request();
   $$("[data-tabs]").forEach(tabs);
   observers();
@@ -115,6 +115,15 @@
     gal.addEventListener("scroll", update, { passive: true });
     window.addEventListener("resize", update, { passive: true });
     update();
+  }
+
+  // Normale Seiten: zu #abschnitt springen, auch nachdem Bilder geladen sind
+  function anchor() {
+    var el = location.hash.length > 1 ? document.getElementById(location.hash.slice(1)) : null;
+    if (!el || el.id === "main") return;
+    var go = function () { el.scrollIntoView({ behavior: "instant" }); };
+    go();
+    if (document.readyState !== "complete") window.addEventListener("load", go, { once: true });
   }
 
   // Ebenen: pro Adresse (#quelle, #seelen ...) eine eigene Seite
